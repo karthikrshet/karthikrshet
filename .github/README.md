@@ -238,11 +238,11 @@ career-agents path ai-engineer
 
 <!-- CONTRIB_START -->
 <ul>
+  <li><b>Nov 28, 2026</b> &nbsp;Pushed to <code>main</code> on <b>x-agent-kit</b> &nbsp;&middot;&nbsp; <a href='https://github.com/karthikrshet/x-agent-kit'>repo</a></li>
+  <li><b>Nov 28, 2026</b> &nbsp;Pushed to <code>main</code> on <b>aiskills</b> &nbsp;&middot;&nbsp; <a href='https://github.com/karthikrshet/aiskills'>repo</a></li>
+  <li><b>Nov 28, 2026</b> &nbsp;Created branch in <b>aiskills</b> &nbsp;&middot;&nbsp; <a href='https://github.com/karthikrshet/aiskills'>repo</a></li>
   <li><b>Nov 28, 2026</b> &nbsp;Starred <b>x-agent-kit</b> &nbsp;&middot;&nbsp; <a href='https://github.com/karthikrshet/x-agent-kit'>repo</a></li>
   <li><b>Nov 28, 2026</b> &nbsp;Merged pull request #15 in <b>x-agent-kit</b> &nbsp;&middot;&nbsp; <a href='https://github.com/karthikrshet/x-agent-kit'>repo</a></li>
-  <li><b>Nov 28, 2026</b> &nbsp;Opened pull request #15 in <b>x-agent-kit</b> &nbsp;&middot;&nbsp; <a href='https://github.com/karthikrshet/x-agent-kit'>repo</a></li>
-  <li><b>Nov 28, 2026</b> &nbsp;Closed pull request #6 in <b>x-agent-kit</b> &nbsp;&middot;&nbsp; <a href='https://github.com/karthikrshet/x-agent-kit'>repo</a></li>
-  <li><b>Nov 28, 2026</b> &nbsp;Closed pull request #9 in <b>x-agent-kit</b> &nbsp;&middot;&nbsp; <a href='https://github.com/karthikrshet/x-agent-kit'>repo</a></li>
 </ul>
 <!-- CONTRIB_END -->
 
