@@ -123,6 +123,7 @@ career-agents path ai-engineer
 <!-- PROJECTS_START -->
 | Project | Description | Stack | ★ |
 | :-- | :-- | :-- | --: |
+| **[saarthi ↗](https://github.com/karthikrshet/saarthi)** | 🚧 First public release in progress. Full documentation is landing this week. | JavaScript | 0 |
 | **[SandPay ↗](https://github.com/karthikrshet/SandPay)** | Every Indian payment gateway on localhost: Razorpay, PhonePe, Cashfree, PayU & Paytm emulator with UPI, all… | TypeScript | 1 |
 | **[x-agent-kit ↗](https://github.com/karthikrshet/x-agent-kit#readme)** | X agents & X (Twitter) automation for builders: AI growth team with daily autopilot, 13 skills, 8 agents an… | JavaScript | 3 |
 | **[aiskills ↗](https://github.com/karthikrshet/aiskills)** | Reusable, tool-agnostic AI engineering skills, workflows, and evaluation playbooks for AI coding agents. | Python | 4 |
@@ -133,7 +134,7 @@ career-agents path ai-engineer
 | **[agent-reliability ↗](https://github.com/karthikrshet/agent-reliability)** | Open-source reliability engineering platform for tool-using AI agents. Run stateful evaluations, determinis… | Python | 3 |
 | **[NeuroSymbolic-AI ↗](https://github.com/karthikrshet/NeuroSymbolic-AI)** | A hybrid neuro-symbolic multi-agent platform combining calibrated machine learning models, deterministic fo… | Python | 3 |
 | **[Errand-Agent ↗](https://github.com/karthikrshet/Errand-Agent)** | A chat agent that arranges home-service errands (plumber, electrician, AC servicing, cleaning) against a mo… | Python | 3 |
-| **[Career-Agents ↗](https://github.com/karthikrshet/Career-Agents)** | The Open-Source AI Career Operating System. 167 Specialized AI Agents across 19 Divisions, Voice Lab (27 La… | TypeScript | 70 |
+| **[Career-Agents ↗](https://github.com/karthikrshet/Career-Agents)** | The Open-Source AI Career Operating System. 167 Specialized AI Agents across 19 Divisions, Voice Lab (27 La… | TypeScript | 71 |
 | **[ClaudeMark ↗](https://github.com/karthikrshet/ClaudeMark)** | Open-source, local-first AI watermark & provenance forensics platform (C2PA, metadata, steganography). | Python | 10 |
 | **[localpay ↗](https://github.com/karthikrshet/localpay)** | Test your Razorpay integration offline. A free, open-source local emulator of the Razorpay API with a test… | TypeScript | 4 |
 | **[payment-gateway ↗](https://github.com/karthikrshet/payment-gateway)** | A full-stack, production-grade payment gateway simulation modeling Stripe & modern payment rails. Features… | JavaScript | 3 |
@@ -239,11 +240,11 @@ career-agents path ai-engineer
 
 <!-- CONTRIB_START -->
 <ul>
-  <li><b>Nov 30, 2026</b> &nbsp;Starred <b>SandPay</b> &nbsp;&middot;&nbsp; <a href='https://github.com/karthikrshet/SandPay'>repo</a></li>
-  <li><b>Nov 28, 2026</b> &nbsp;Pushed to <code>feat/autopilot</code> on <b>x-agent-kit</b> &nbsp;&middot;&nbsp; <a href='https://github.com/karthikrshet/x-agent-kit'>repo</a></li>
   <li><b>Nov 28, 2026</b> &nbsp;Pushed to <code>main</code> on <b>x-agent-kit</b> &nbsp;&middot;&nbsp; <a href='https://github.com/karthikrshet/x-agent-kit'>repo</a></li>
-  <li><b>Nov 28, 2026</b> &nbsp;Pushed to <code>main</code> on <b>aiskills</b> &nbsp;&middot;&nbsp; <a href='https://github.com/karthikrshet/aiskills'>repo</a></li>
-  <li><b>Nov 28, 2026</b> &nbsp;Created branch in <b>aiskills</b> &nbsp;&middot;&nbsp; <a href='https://github.com/karthikrshet/aiskills'>repo</a></li>
+  <li><b>Nov 29, 2026</b> &nbsp;Created branch in <b>SandPay</b> &nbsp;&middot;&nbsp; <a href='https://github.com/karthikrshet/SandPay'>repo</a></li>
+  <li><b>Nov 28, 2026</b> &nbsp;Pushed to <code>main</code> on <b>x-agent-kit</b> &nbsp;&middot;&nbsp; <a href='https://github.com/karthikrshet/x-agent-kit'>repo</a></li>
+  <li><b>Nov 28, 2026</b> &nbsp;Pushed to <code>deps/update-all</code> on <b>x-agent-kit</b> &nbsp;&middot;&nbsp; <a href='https://github.com/karthikrshet/x-agent-kit'>repo</a></li>
+  <li><b>Nov 28, 2026</b> &nbsp;Created branch in <b>x-agent-kit</b> &nbsp;&middot;&nbsp; <a href='https://github.com/karthikrshet/x-agent-kit'>repo</a></li>
 </ul>
 <!-- CONTRIB_END -->
 
