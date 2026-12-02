@@ -123,8 +123,8 @@ career-agents path ai-engineer
 <!-- PROJECTS_START -->
 | Project | Description | Stack | ★ |
 | :-- | :-- | :-- | --: |
-| **[saarthi ↗](https://github.com/karthikrshet/saarthi)** | 🚧 First public release in progress. Full documentation is landing this week. | JavaScript | 0 |
 | **[SandPay ↗](https://github.com/karthikrshet/SandPay)** | Every Indian payment gateway on localhost: Razorpay, PhonePe, Cashfree, PayU & Paytm emulator with UPI, all… | TypeScript | 1 |
+| **[saarthi ↗](https://github.com/karthikrshet/saarthi#readme)** | The charioteer for your coding agents. 81 agents, 174 skills, 102 commands, 17 hooks, memory, a security sc… | JavaScript | 2 |
 | **[x-agent-kit ↗](https://github.com/karthikrshet/x-agent-kit#readme)** | X agents & X (Twitter) automation for builders: AI growth team with daily autopilot, 13 skills, 8 agents an… | JavaScript | 3 |
 | **[aiskills ↗](https://github.com/karthikrshet/aiskills)** | Reusable, tool-agnostic AI engineering skills, workflows, and evaluation playbooks for AI coding agents. | Python | 4 |
 | **[trailcut ↗](https://github.com/karthikrshet/trailcut)** | Plan the cheapest, tax-smart Regular → Direct mutual fund switch, lot by lot, from your CAS statement. AI a… | Python | 3 |
@@ -244,11 +244,11 @@ career-agents path ai-engineer
 
 <!-- CONTRIB_START -->
 <ul>
+  <li><b>Dec 02, 2026</b> &nbsp;Starred <b>saarthi</b> &nbsp;&middot;&nbsp; <a href='https://github.com/karthikrshet/saarthi'>repo</a></li>
+  <li><b>Nov 30, 2026</b> &nbsp;Pushed to <code>main</code> on <b>saarthi</b> &nbsp;&middot;&nbsp; <a href='https://github.com/karthikrshet/saarthi'>repo</a></li>
+  <li><b>Nov 30, 2026</b> &nbsp;Pushed to <code>main</code> on <b>SandPay</b> &nbsp;&middot;&nbsp; <a href='https://github.com/karthikrshet/SandPay'>repo</a></li>
+  <li><b>Nov 30, 2026</b> &nbsp;Pushed to <code>main</code> on <b>saarthi</b> &nbsp;&middot;&nbsp; <a href='https://github.com/karthikrshet/saarthi'>repo</a></li>
   <li><b>Nov 28, 2026</b> &nbsp;Pushed to <code>main</code> on <b>x-agent-kit</b> &nbsp;&middot;&nbsp; <a href='https://github.com/karthikrshet/x-agent-kit'>repo</a></li>
-  <li><b>Nov 29, 2026</b> &nbsp;Created branch in <b>SandPay</b> &nbsp;&middot;&nbsp; <a href='https://github.com/karthikrshet/SandPay'>repo</a></li>
-  <li><b>Nov 28, 2026</b> &nbsp;Pushed to <code>main</code> on <b>x-agent-kit</b> &nbsp;&middot;&nbsp; <a href='https://github.com/karthikrshet/x-agent-kit'>repo</a></li>
-  <li><b>Nov 28, 2026</b> &nbsp;Pushed to <code>deps/update-all</code> on <b>x-agent-kit</b> &nbsp;&middot;&nbsp; <a href='https://github.com/karthikrshet/x-agent-kit'>repo</a></li>
-  <li><b>Nov 28, 2026</b> &nbsp;Created branch in <b>x-agent-kit</b> &nbsp;&middot;&nbsp; <a href='https://github.com/karthikrshet/x-agent-kit'>repo</a></li>
 </ul>
 <!-- CONTRIB_END -->
 
