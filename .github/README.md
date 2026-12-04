@@ -185,10 +185,10 @@ An open-source emulator of **15 payment gateways** (Razorpay, PhonePe, Cashfree,
 <!-- PROJECTS_START -->
 | Project | Description | Stack | ★ |
 | :-- | :-- | :-- | --: |
+| **[aiskills ↗](https://github.com/karthikrshet/aiskills)** | Reusable, tool-agnostic AI engineering skills, workflows, and evaluation playbooks for AI coding agents. | Python | 4 |
 | **[SandPay ↗](https://github.com/karthikrshet/SandPay)** | Every Indian payment gateway on localhost: Razorpay, PhonePe, Cashfree, PayU & Paytm emulator with UPI, all… | TypeScript | 1 |
 | **[saarthi ↗](https://github.com/karthikrshet/saarthi#readme)** | The charioteer for your coding agents. 81 agents, 174 skills, 102 commands, 17 hooks, memory, a security sc… | JavaScript | 2 |
 | **[x-agent-kit ↗](https://github.com/karthikrshet/x-agent-kit#readme)** | X agents & X (Twitter) automation for builders: AI growth team with daily autopilot, 13 skills, 8 agents an… | JavaScript | 3 |
-| **[aiskills ↗](https://github.com/karthikrshet/aiskills)** | Reusable, tool-agnostic AI engineering skills, workflows, and evaluation playbooks for AI coding agents. | Python | 4 |
 | **[trailcut ↗](https://github.com/karthikrshet/trailcut)** | Plan the cheapest, tax-smart Regular → Direct mutual fund switch, lot by lot, from your CAS statement. AI a… | Python | 3 |
 | **[aegisheal ↗](https://github.com/karthikrshet/aegisheal)** | Agentic AI self-healing platform that monitors services, detects failures, finds the root cause with an AI… | JavaScript | 3 |
 | **[A-Hybrid-Symbolic-Neural-Framework-for-Interpretable-Decision-Support ↗](https://github.com/karthikrshet/A-Hybrid-Symbolic-Neural-Framework-for-Interpretable-Decision-Support)** | A multi-domain, multi-agent neuro-symbolic decision-support platform. Ask a question in plain language, the… | Python | 3 |
@@ -322,11 +322,11 @@ An open-source emulator of **15 payment gateways** (Razorpay, PhonePe, Cashfree,
 
 <!-- CONTRIB_START -->
 <ul>
+  <li><b>Dec 04, 2026</b> &nbsp;Merged pull request #1 in <b>karthikrshet</b> &nbsp;&middot;&nbsp; <a href='https://github.com/karthikrshet/karthikrshet'>repo</a></li>
+  <li><b>Dec 04, 2026</b> &nbsp;Opened pull request #1 in <b>karthikrshet</b> &nbsp;&middot;&nbsp; <a href='https://github.com/karthikrshet/karthikrshet'>repo</a></li>
   <li><b>Dec 02, 2026</b> &nbsp;Starred <b>saarthi</b> &nbsp;&middot;&nbsp; <a href='https://github.com/karthikrshet/saarthi'>repo</a></li>
   <li><b>Nov 30, 2026</b> &nbsp;Pushed to <code>main</code> on <b>saarthi</b> &nbsp;&middot;&nbsp; <a href='https://github.com/karthikrshet/saarthi'>repo</a></li>
   <li><b>Nov 30, 2026</b> &nbsp;Pushed to <code>main</code> on <b>SandPay</b> &nbsp;&middot;&nbsp; <a href='https://github.com/karthikrshet/SandPay'>repo</a></li>
-  <li><b>Nov 30, 2026</b> &nbsp;Pushed to <code>main</code> on <b>saarthi</b> &nbsp;&middot;&nbsp; <a href='https://github.com/karthikrshet/saarthi'>repo</a></li>
-  <li><b>Nov 28, 2026</b> &nbsp;Pushed to <code>main</code> on <b>x-agent-kit</b> &nbsp;&middot;&nbsp; <a href='https://github.com/karthikrshet/x-agent-kit'>repo</a></li>
 </ul>
 <!-- CONTRIB_END -->
 
