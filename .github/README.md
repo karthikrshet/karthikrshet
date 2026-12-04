@@ -231,6 +231,7 @@ An open-source emulator of **15 payment gateways** (Razorpay, PhonePe, Cashfree,
 <!-- PROJECTS_START -->
 | Project | Description | Stack | ★ |
 | :-- | :-- | :-- | --: |
+| **[tokray ↗](https://github.com/karthikrshet/tokray#readme)** | 🩻 X-ray your AI coding agents. Find wasted tokens in Claude Code, Codex, Gemini CLI & OpenCode, fix prompt-… | JavaScript | 1 |
 | **[aiskills ↗](https://github.com/karthikrshet/aiskills)** | Reusable, tool-agnostic AI engineering skills, workflows, and evaluation playbooks for AI coding agents. | Python | 4 |
 | **[SandPay ↗](https://github.com/karthikrshet/SandPay)** | Every Indian payment gateway on localhost: Razorpay, PhonePe, Cashfree, PayU & Paytm emulator with UPI, all… | TypeScript | 1 |
 | **[saarthi ↗](https://github.com/karthikrshet/saarthi#readme)** | The charioteer for your coding agents. 81 agents, 174 skills, 102 commands, 17 hooks, memory, a security sc… | JavaScript | 2 |
@@ -353,11 +354,11 @@ An open-source emulator of **15 payment gateways** (Razorpay, PhonePe, Cashfree,
 
 <!-- CONTRIB_START -->
 <ul>
-  <li><b>Dec 04, 2026</b> &nbsp;Merged pull request #2 in <b>karthikrshet</b> &nbsp;&middot;&nbsp; <a href='https://github.com/karthikrshet/karthikrshet'>repo</a></li>
-  <li><b>Dec 04, 2026</b> &nbsp;Opened pull request #2 in <b>karthikrshet</b> &nbsp;&middot;&nbsp; <a href='https://github.com/karthikrshet/karthikrshet'>repo</a></li>
-  <li><b>Dec 04, 2026</b> &nbsp;Merged pull request #1 in <b>karthikrshet</b> &nbsp;&middot;&nbsp; <a href='https://github.com/karthikrshet/karthikrshet'>repo</a></li>
-  <li><b>Dec 04, 2026</b> &nbsp;Opened pull request #1 in <b>karthikrshet</b> &nbsp;&middot;&nbsp; <a href='https://github.com/karthikrshet/karthikrshet'>repo</a></li>
-  <li><b>Dec 02, 2026</b> &nbsp;Starred <b>saarthi</b> &nbsp;&middot;&nbsp; <a href='https://github.com/karthikrshet/saarthi'>repo</a></li>
+  <li><b>Dec 04, 2026</b> &nbsp;Starred <b>tokray</b> &nbsp;&middot;&nbsp; <a href='https://github.com/karthikrshet/tokray'>repo</a></li>
+  <li><b>Dec 04, 2026</b> &nbsp;Opened pull request #8 in <b>tokray</b> &nbsp;&middot;&nbsp; <a href='https://github.com/karthikrshet/tokray'>repo</a></li>
+  <li><b>Dec 04, 2026</b> &nbsp;Merged pull request #7 in <b>tokray</b> &nbsp;&middot;&nbsp; <a href='https://github.com/karthikrshet/tokray'>repo</a></li>
+  <li><b>Dec 04, 2026</b> &nbsp;Opened pull request #7 in <b>tokray</b> &nbsp;&middot;&nbsp; <a href='https://github.com/karthikrshet/tokray'>repo</a></li>
+  <li><b>Dec 04, 2026</b> &nbsp;Closed pull request #4 in <b>tokray</b> &nbsp;&middot;&nbsp; <a href='https://github.com/karthikrshet/tokray'>repo</a></li>
 </ul>
 <!-- CONTRIB_END -->
 
