@@ -1,16 +1,16 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:2563eb,100:7c3aed&text=Karthik%20Rajesh%20Shet&fontColor=ffffff&fontSize=40&fontAlignY=38&desc=Software%20Engineer%20•%20Founder%20%40%20CodeMyFYP%20•%20Open%20Source%20Builder&descAlignY=58&descSize=15&animation=fadeIn" width="720" height="auto" alt="Karthik Rajesh Shet" />
+<img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:2563eb,100:7c3aed&text=Karthik%20Rajesh%20Shet&fontColor=ffffff&fontSize=40&fontAlignY=38&desc=Applied%20AI%20Engineer%20•%20Founder%20%40%20CodeMyFYP%20•%20AI%20Agents%20%26%20MCP%20Servers&descAlignY=58&descSize=15&animation=fadeIn" width="720" height="auto" alt="Karthik Rajesh Shet" />
 
 <br /><br />
 
 <a href="https://github.com/karthikrshet">
-<img src="https://readme-typing-svg.demolab.com/?lines=Software+Engineer;Full+Stack+Developer;Open+Source+Maintainer;AI+Product+Builder;Founder+%40+CodeMyFYP;Creator+of+Career-Agents&font=Fira+Code&center=true&width=700&height=40&color=2563EB&vCenter=true&size=17&pause=1800" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com/?lines=Applied+AI+Engineer+%E2%80%A2+Bengaluru;I+build+AI+agents+that+run+in+production;LLM+proposes+%E2%86%92+code+disposes;Founder+%40+CodeMyFYP+%26+CodeMyFYP+Academy;Creator+of+Career-Agents+%26+SandPay;Demoed+at+Razorpay+Builders+Day+2026&font=Fira+Code&center=true&width=700&height=40&color=2563EB&vCenter=true&size=17&pause=1800" alt="Typing SVG" />
 </a>
 
 <br /><br />
 
-<a href="https://karthikrajeshshet.vercel.app"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" height="28" alt="Portfolio" /></a>
+<a href="https://karthikshet.com"><img src="https://img.shields.io/badge/karthikshet.com-000000?style=for-the-badge&logo=vercel&logoColor=white" height="28" alt="Portfolio" /></a>
 <a href="mailto:kartikrshet@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" height="28" alt="Email" /></a>
 <a href="https://www.linkedin.com/in/karthik-rajesh-shet"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" height="28" alt="LinkedIn" /></a>
 <a href="https://github.com/karthikrshet"><img src="https://img.shields.io/badge/GitHub-111111?style=for-the-badge&logo=github&logoColor=white" height="28" alt="GitHub" /></a>
@@ -20,13 +20,20 @@
 
 <br /><br />
 
+<a href="https://github.com/karthikrshet?tab=followers"><img src="https://img.shields.io/github/followers/karthikrshet?label=Followers&style=social" alt="GitHub followers" /></a>
+<a href="https://github.com/karthikrshet/Career-Agents"><img src="https://img.shields.io/github/stars/karthikrshet/Career-Agents?label=Career-Agents&style=social" alt="Career-Agents stars" /></a>
+<a href="https://github.com/karthikrshet/SandPay"><img src="https://img.shields.io/github/stars/karthikrshet/SandPay?label=SandPay&style=social" alt="SandPay stars" /></a>
+<img src="https://komarev.com/ghpvc/?username=karthikrshet&label=Profile%20views&color=2563eb&style=flat" alt="Profile views" />
+
+<br /><br />
+
 <img src="https://raw.githubusercontent.com/karthikrshet/karthikrshet/main/assets/header.svg" width="720" height="auto" alt="Karthik Rajesh Shet — Terminal Header" />
 
 <br /><br />
 
 <img src="https://raw.githubusercontent.com/karthikrshet/karthikrshet/main/assets/badges/badge-company.svg" height="26" alt="CodeMyFYP" />
-<img src="https://raw.githubusercontent.com/karthikrshet/karthikrshet/main/assets/badges/badge-role.svg" height="26" alt="Software Engineer & Founder" />
-<img src="https://raw.githubusercontent.com/karthikrshet/karthikrshet/main/assets/badges/badge-focus.svg" height="26" alt="AI & Full Stack" />
+<img src="https://raw.githubusercontent.com/karthikrshet/karthikrshet/main/assets/badges/badge-role.svg" height="26" alt="AI Engineer & Founder" />
+<img src="https://raw.githubusercontent.com/karthikrshet/karthikrshet/main/assets/badges/badge-focus.svg" height="26" alt="AI Agents & MCP" />
 
 <br /><br />
 
@@ -38,87 +45,142 @@
 
 ---
 
+```text
+karthik@bengaluru:~$ neofetch
+
+██╗  ██╗██████╗ ███████╗     karthik@codemyfyp
+██║ ██╔╝██╔══██╗██╔════╝     ─────────────────────────────────────────
+█████╔╝ ██████╔╝███████╗     Role ....... Applied AI Engineer & Founder
+██╔═██╗ ██╔══██╗╚════██║     Company .... CodeMyFYP · CodeMyFYP Academy
+██║  ██╗██║  ██║███████║     Location ... Bengaluru, India  (IST, UTC+5:30)
+╚═╝  ╚═╝╚═╝  ╚═╝╚══════╝     Builds ..... AI agents · MCP servers · RAG
+                             Stack ...... Python · TypeScript · Next.js
+  ┌──────────────────────┐   LLMs ....... Claude · OpenAI · Gemini
+  │ guardrails in code   │   Shipped .... 10+ open-source agent systems
+  │ evals before launch  │   Tests ...... 2,000+ automated, no API key
+  │ humans on escalation │   Commits .... 10,000+ contributions / year
+  └──────────────────────┘   Status ..... open to AI engineering roles ●
+```
+
+---
+
 <p><img src="https://raw.githubusercontent.com/karthikrshet/karthikrshet/main/assets/icon-profile.svg" width="20" height="20" align="absmiddle" alt="profile icon" /> <code>karthik=# profile</code></p>
 
-> **Software Engineer, AI Engineer & Founder** with hands-on experience designing, building, and deploying production-grade AI applications, Large Language Model (LLM) workflows, Agentic AI systems, Retrieval-Augmented Generation (RAG) pipelines, and Model Context Protocol (MCP) servers. Experienced in developing scalable backend microservices using **TypeScript, Python, Next.js, Node.js, PostgreSQL, Redis, and Docker**.
+> **Applied AI Engineer & founder in Bengaluru** who builds AI agents that run in production, not just demos. Payment-recovery agents demoed at **Razorpay Builders Day**, a self-healing services agent that recovers crashes in **2–5 seconds**, **SandPay** (15 payment gateways emulated on localhost) and **Career-Agents**, an open-source MCP platform with **167+ agents**.
 >
-> Founder of **CodeMyFYP** and maintainer of **Career-Agents**, an open-source AI career operating system with 167+ specialized AI agents across 19 divisions, Spoken Voice Lab (27 languages), and production MCP server. Strong CS fundamentals backed by **339 solved problems on LeetCode with a 93.13% acceptance rate**.
+> I founded **moneycase** (10,000+ users, 100M+ page views a month), now run **CodeMyFYP** and **CodeMyFYP Academy** (40+ interns mentored), and run a tool-calling Claude agent that handles **2,000+ conversations a month**. Strong CS fundamentals: **351+ LeetCode problems** solved with a **92.91% acceptance rate**.
+
+```text
+   how I build agents that touch real money
+   ─────────────────────────────────────────
+
+   user ──▶ ┌─────────┐  proposes  ┌──────────────┐  allowed?  ┌──────────┐
+            │   LLM   │ ─────────▶ │ policy (code)│ ─────────▶ │  tools   │
+            └─────────┘            └──────┬───────┘            └────┬─────┘
+                 ▲                        │ blocked                 │
+                 │                        ▼                         ▼
+                 │                 ┌──────────────┐          ┌────────────┐
+                 └──── evals ◀──── │ human review │          │ audit log  │
+                                   └──────────────┘          └────────────┘
+
+   no OTPs · no card details · official payment links only · every call logged
+```
+
+---
+
+<p><img src="https://raw.githubusercontent.com/karthikrshet/karthikrshet/main/assets/icon-certs.svg" width="20" height="20" align="absmiddle" alt="highlights icon" /> <code>karthik=# SELECT * FROM highlights_2026 ORDER BY date DESC;</code></p>
+
+| When | Highlight |
+| :--- | :--- |
+| **Nov 2026** | Released **[SandPay 0.1.0](https://github.com/karthikrshet/SandPay)**: 15 payment gateways (13 Indian + Stripe & PayPal) on localhost, 984 tests, 75/75 cross-gateway checks |
+| **Nov 2026** | Selected as one of 30–35 builders for the **Razorpay Rize x AI Learn Circle "Fix My Itch"** buildathon |
+| **Oct 2026** | **EnrolPilot** payment-recovery agents selected for demo at **Razorpay Builders Day** |
+| **Oct 2026** | **CodeMyFYP** accepted into **Anthropic's Claude Startup Program** |
+| **Oct 2026** | **Symbolic Neural Risk Platform** included in the XERJ Corpus Hub |
+| **Aug 2026** | Introduced **Career-Agents** at Google Cloud's *Architecting the Future of AI* event, Google Ananta, Bengaluru |
+| **Jul 2026** | Took part in **India Builds with Claude**, hosted by Anthropic, Razorpay and Peak XV |
 
 ---
 
 <p><img src="https://raw.githubusercontent.com/karthikrshet/karthikrshet/main/assets/icon-stack.svg" width="20" height="20" align="absmiddle" alt="stack icon" /> <code>karthik=# stack</code></p>
 
-**AI & Machine Learning**  
-`OpenAI API` · `Gemini API` · `Claude API` · `Agentic AI` · `RAG Pipelines` · `Vector Search` · `Model Context Protocol (MCP)` · `Prompt Engineering`
+**AI & LLM Engineering**  
+`Claude API` · `OpenAI API` · `Gemini API` · `Model Context Protocol (MCP)` · `Agentic AI` · `Multi-Turn Tool-Calling` · `RAG` · `pgvector` · `LangChain` · `LangGraph` · `LLM Evals` · `Prompt Engineering`
 
 **Languages & Frontend**  
-`TypeScript` · `JavaScript` · `Python` · `Java` · `Kotlin` · `React.js` · `Next.js` · `Tailwind CSS` · `HTML5` · `CSS3`
+`Python` · `TypeScript` · `JavaScript` · `Java` · `Kotlin` · `SQL` · `React.js` · `Next.js` · `Tailwind CSS` · `Jetpack Compose`
 
 **Backend & Distributed Systems**  
-`Node.js` · `Express.js` · `Fastify` · `REST APIs` · `GraphQL` · `Microservices` · `BullMQ` · `Idempotent APIs` · `Webhooks`
+`Node.js` · `Express.js` · `Fastify` · `FastAPI` · `Flask` · `REST APIs` · `GraphQL` · `Microservices` · `BullMQ` · `Webhooks` · `Idempotent APIs`
 
 **Databases & Storage**  
-`PostgreSQL` · `MongoDB` · `MySQL` · `Redis` · `Prisma ORM` · `Schema Design` · `Query Optimization`
+`PostgreSQL` · `MongoDB` · `MySQL` · `Redis` · `SQLite` · `Prisma ORM` · `Schema Design` · `Query Optimization`
 
-**Cloud, DevOps & Tooling**  
-`AWS` · `Docker` · `GitHub Actions` · `Linux` · `Nginx` · `Git` · `Postman` · `VS Code` · `Jest`
+**Cloud, DevOps & Testing**  
+`AWS` · `Docker` · `GitHub Actions` · `Vercel` · `Render` · `Linux` · `Nginx` · `pytest` · `Vitest` · `Playwright` · `Jest`
 
 ---
 
-<p><img src="https://raw.githubusercontent.com/karthikrshet/karthikrshet/main/assets/icon-works.svg" width="20" height="20" align="absmiddle" alt="works icon" /> <code>karthik=# flagship project</code></p>
+<p><img src="https://raw.githubusercontent.com/karthikrshet/karthikrshet/main/assets/icon-works.svg" width="20" height="20" align="absmiddle" alt="works icon" /> <code>karthik=# flagship projects</code></p>
 
-### Career-Agents — The Open Source Career Operating System
+### 🧭 Career-Agents — the open-source AI Career Operating System
 
-Career-Agents is an open-source AI platform, global CLI, and Model Context Protocol (MCP) server that empowers students, developers, and professionals to optimize resumes, prepare for interviews, analyze job compatibility, and navigate career paths using specialized AI agents.
+An open-source AI platform, global CLI and production **MCP server** that helps students, developers and professionals optimize resumes, prepare for interviews, analyze job fit and plan career paths with specialized agents.
 
 | Feature | Details |
 | :--- | :--- |
-| **Specialized Agents** | 167+ AI agents across 19 functional divisions |
-| **Voice & Multimodal** | Spoken Voice Lab (27 Languages) & Career Knowledge Graph |
-| **MCP Integration** | Production MCP server for Claude Desktop, Cursor, and Windsurf |
-| **Resume & Interview** | ATS Resume Studio, FAANG Interview Tracks & GitHub Portfolio Auditor |
-| **Deployment** | Global CLI published on NPM (`npm install -g career-agents`) |
+| **Specialized Agents** | 167+ AI agents across 19 divisions |
+| **MCP Integration** | Production MCP server exposing 10 tools for Claude Desktop, Cursor and Windsurf |
+| **Voice & Multimodal** | Spoken Voice Lab (27 languages) & Career Knowledge Graph |
+| **Resume & Interview** | ATS Resume Studio, FAANG interview tracks & GitHub Portfolio Auditor |
+| **Efficiency** | Up to 85% lower token usage through context-budget design |
+| **Distribution** | Global CLI on NPM (`npm install -g career-agents`) |
 
 ```bash
-# Global CLI Installation
 npm install -g career-agents
 
-# Quick Start Commands
-career-agents doctor
-career-agents assess
-career-agents recommend
-career-agents company google
+career-agents doctor          # check your setup
+career-agents assess          # skills assessment
+career-agents recommend       # role recommendations
+career-agents company google  # company-specific prep
 career-agents path ai-engineer
 ```
 
-- Repository: [github.com/karthikrshet/Career-Agents](https://github.com/karthikrshet/Career-Agents)
-- NPM Package: [npmjs.com/package/career-agents](https://www.npmjs.com/package/career-agents)
+[Repository](https://github.com/karthikrshet/Career-Agents) · [NPM package](https://www.npmjs.com/package/career-agents)
+
+### 💳 SandPay — every Indian payment gateway on localhost
+
+An open-source emulator of **15 payment gateways** (Razorpay, PhonePe, Cashfree, PayU, Paytm, CCAvenue, BillDesk, Stripe, PayPal and more) with UPI AutoPay, payment links, outage simulation and a cross-gateway compatibility suite. **984 automated tests**, **75/75** compatibility checks.
+
+[Repository](https://github.com/karthikrshet/SandPay) · [v0.1.0 release](https://github.com/karthikrshet/SandPay/releases/tag/v0.1.0)
 
 ---
 
 <p><img src="https://raw.githubusercontent.com/karthikrshet/karthikrshet/main/assets/icon-works.svg" width="20" height="20" align="absmiddle" alt="works icon" /> <code>karthik=# featured projects</code></p>
 
-| Project | Description | Stack | Repository |
-| :--- | :--- | :--- | :--- |
-| **[Career-Agents ↗](https://github.com/karthikrshet/Career-Agents)** | Open-source Career OS with 167+ AI Agents, Spoken Voice Lab (27 langs), MCP server & CLI | Next.js · TypeScript · Python · MCP · OpenAI | [GitHub ↗](https://github.com/karthikrshet/Career-Agents) |
-| **[ClaudeMark ↗](https://github.com/karthikrshet/ClaudeMark)** | Open-source AI watermark & provenance forensics platform (C2PA, steganography, SARIF) | Python · Steganography · Security · C2PA | [GitHub ↗](https://github.com/karthikrshet/ClaudeMark) |
-| **[tracegraph-ai ↗](https://github.com/karthikrshet/tracegraph-ai)** | AI-powered trace graph analysis & telemetry diagnostics for LLM architectures | Python · Tracing · Graph Analytics | [GitHub ↗](https://github.com/karthikrshet/tracegraph-ai) |
-| **[aiskills ↗](https://github.com/karthikrshet/aiskills)** | Reusable AI engineering skills, workflows, and evaluation playbooks for coding agents | Python · DevTools · AI Agents · RAG | [GitHub ↗](https://github.com/karthikrshet/aiskills) |
-| **[NVIDIA-Agent-Doctor ↗](https://github.com/karthikrshet/NVIDIA-Agent-Doctor)** | NVIDIA AI environment diagnostics, security, compatibility & benchmarking CLI | Python · CUDA · GPU · Deep Learning · MCP | [GitHub ↗](https://github.com/karthikrshet/NVIDIA-Agent-Doctor) |
-| **[CareerByte-AI ↗](https://github.com/karthikrshet/CareerByte-AI)** | AI-powered career copilot for job discovery, ATS optimization & interview prep | Next.js · TypeScript · PostgreSQL · Prisma · Gemini | [GitHub ↗](https://github.com/karthikrshet/CareerByte-AI) |
-| **[adintel.ai ↗](https://github.com/karthikrshet/adintel.ai)** | AI campaign intelligence platform for media buyers (Meta, Google, TikTok) | Next.js · TypeScript · PostgreSQL · OpenAI | [GitHub ↗](https://github.com/karthikrshet/adintel.ai) |
-| **[GPU-Insight-AI ↗](https://github.com/karthikrshet/GPU-Insight-AI)** | Android GPU monitoring & AI diagnostics platform with real-time hardware telemetry | Kotlin · Jetpack Compose · Gemini AI · Room | [GitHub ↗](https://github.com/karthikrshet/GPU-Insight-AI) |
-| **[auditforge-ai ↗](https://github.com/karthikrshet/auditforge-ai)** | AI-powered website auditor for SEO, Performance, Accessibility & AI Visibility | Next.js · TypeScript · Gemini AI · Security Pipelines | [GitHub ↗](https://github.com/karthikrshet/auditforge-ai) |
-| **[LearnOS-ai ↗](https://github.com/karthikrshet/LearnOS-ai)** | AI-powered Learning OS generating personalized roadmaps, projects & workspaces | Next.js · TypeScript · PostgreSQL · OpenAI | [GitHub ↗](https://github.com/karthikrshet/LearnOS-ai) |
-| **[CodeRAG ↗](https://github.com/karthikrshet/coderag)** | Production-ready AST-parsed RAG engine for codebases with precise citations | Python · Tree-Sitter · PostgreSQL · Embeddings | [GitHub ↗](https://github.com/karthikrshet/coderag) |
-| **[Kestrel ↗](https://github.com/karthikrshet/kestrel)** | Autonomous AI software engineering platform with multi-agent orchestration | Next.js · Fastify · TypeScript · Redis · BullMQ | [GitHub ↗](https://github.com/karthikrshet/kestrel) |
-| **[JobPilot AI ↗](https://github.com/karthikrshet/jobpilot-ai)** | Personal AI job copilot for automated discovery, match scoring & interview prep | Next.js 15 · TypeScript · PostgreSQL · BullMQ | [GitHub ↗](https://github.com/karthikrshet/jobpilot-ai) |
+| Project | What it does | Stack |
+| :--- | :--- | :--- |
+| **[SandPay ↗](https://github.com/karthikrshet/SandPay)** | 15 payment gateways emulated on localhost; 984 tests, 75/75 compatibility checks | TypeScript · Node.js 22 · Fastify · Playwright |
+| **EnrolPilot** | Agent team that calls leads, sends official payment links and recovers failed payments; demoed at Razorpay Builders Day | Razorpay Agent Studio · Voice AI · WhatsApp |
+| **[AegisHeal ↗](https://github.com/karthikrshet/aegisheal)** | Self-healing platform: an AI agent finds the root cause and recovers crashed services in 2–5 s (143 tests) | Node.js · React · Claude API · Docker |
+| **[TrailCut ↗](https://github.com/karthikrshet/trailcut)** | Tax-smart Regular → Direct mutual fund switch planner where the math engine computes every rupee (1,340+ tests) | Python · FastAPI · React · Claude API |
+| **[LocalPay ↗](https://github.com/karthikrshet/localpay)** | Offline Razorpay API emulator on npm: no keys, no ngrok, every edge case one click away | TypeScript · Node.js · Vitest |
+| **[Career-Agents ↗](https://github.com/karthikrshet/Career-Agents)** | Open-source AI Career OS: 167+ agents, 19 divisions, MCP server, Voice Lab, CLI | TypeScript · Python · Next.js · MCP |
+| **[Agent Reliability Lab ↗](https://github.com/karthikrshet/agent-reliability)** | Chaos testing for AI agents: inject real tool failures, check invariants, block regressions in CI | Python · FastAPI · PostgreSQL · MCP |
+| **[InvarPay ↗](https://github.com/karthikrshet/InvarPay)** | Invariant-first payment ops: safe recovery, explainable fraud scoring, ledger reconciliation, MCP checkout agent | Python · FastAPI · Next.js · Redis |
+| **[x-agent-kit ↗](https://github.com/karthikrshet/x-agent-kit)** | Open-source AI growth team for X: draft, validate, schedule and announce from any LLM | TypeScript · Python · MCP · X API |
+| **[saarthi ↗](https://github.com/karthikrshet/saarthi)** | The charioteer for your coding agents: agents, skills, commands, hooks and memory in one kit | JavaScript · Claude Code |
+| **[Errand-Agent ↗](https://github.com/karthikrshet/Errand-Agent)** | Booking agent where the LLM proposes and code disposes: no double booking, never a false "booked" | Python · SQLite · Claude API |
+| **[Paylane Support Agent ↗](https://github.com/karthikrshet/Paylane-Support-Agent)** | Fintech support agent that resisted prompt injection in 3/3 runs with 0 policy-breaking refunds | Python · Claude API · Evals |
+| **[ClaudeMark ↗](https://github.com/karthikrshet/ClaudeMark)** | Local-first AI watermark & provenance forensics (C2PA, steganography, SARIF) | Python · C2PA · Security |
+| **[aiskills ↗](https://github.com/karthikrshet/aiskills)** | 22 skills, workflows and templates for Claude Code, Codex, Cursor, Gemini CLI and Copilot | Python · MCP · Agent Skills |
+| **[CodeRAG ↗](https://github.com/karthikrshet/coderag)** | AST-parsed codebase RAG with hybrid search and file & line citations | Python · Tree-sitter · pgvector |
 
 ---
 
 <p><img src="https://raw.githubusercontent.com/karthikrshet/karthikrshet/main/assets/icon-works.svg" width="20" height="20" align="absmiddle" alt="works icon" /> <code>karthik=# public repositories</code></p>
 
-**Selected public repositories** · refreshed every 12 hours via GitHub API
+**All public repositories** · refreshed every 12 hours via the GitHub API
 
 <!-- PROJECTS_START -->
 | Project | Description | Stack | ★ |
@@ -174,15 +236,28 @@ career-agents path ai-engineer
 
 <p><img src="https://raw.githubusercontent.com/karthikrshet/karthikrshet/main/assets/icon-journey.svg" width="20" height="20" align="absmiddle" alt="journey icon" /> <code>karthik=# experience</code></p>
 
+```text
+2020 ─────── 2021 ─────────────── 2024 ──── 2025 ───── 2026 ─────────────▶ now
+  │            │                     │         │          │
+  freelance    moneycase ────────────┘         CodeMyFYP  Academy · stealth AI startup
+  (ongoing)    10k users · 100M views/mo       AI lead    Mercor · SandPay · EnrolPilot
+```
+
 | Period | Role | Organization | Location |
 | :--- | :--- | :--- | :--- |
-| 2025 — Present | **Founding Software Engineer** | CodeMyFYP IT & Software Solutions | Bengaluru, Karnataka |
-| 2026 — Present | **Founding Lead Platform Engineer** | CodeMyFYP Academy | Bengaluru, Karnataka |
+| Oct 2025 — Present | **Founder & AI Engineering Lead** | [CodeMyFYP IT & Software Solutions](https://codemyfyp.com) | Bengaluru |
+| Sep 2026 — Present | **Founder & CTO** | Stealth AI Startup | Bengaluru |
+| Nov 2026 — Present | **AI Writer (Contract)** | Mercor | Remote |
+| May 2026 — Present | **Founder & Lead Platform Engineer** | [CodeMyFYP Academy](https://academy.codemyfyp.com) | Bengaluru |
+| Jul 2021 — Sep 2024 | **Founder & Product Engineer** | moneycase | India |
+| Oct 2020 — Present | **Freelance Software & AI Engineer** | Self-employed | Remote |
 
-**Selected Impact**
+**Selected impact**
 
-- **CodeMyFYP IT & Software Solutions** — Built production-grade AI applications integrating LLM APIs, cloud-native REST services, PostgreSQL, Redis, and Docker, reducing query latency by 99%. Maintained 99.9% uptime across multi-agent AI workflows and led engineering across 10+ live projects while mentoring 30+ developers.
-- **CodeMyFYP Academy** — Engineered a multi-tenant EdTech SaaS platform serving students, educators, and recruiters across VTU and Bangalore University affiliated colleges (officially listed on the AICTE National Internship Portal). Implemented granular RBAC across 5 roles and integrated payment gateways with idempotent transaction handling.
+- **CodeMyFYP:** Built **EnrolPilot** on Razorpay Agent Studio (lead-calling, payment-recovery and insights agents), demoed at Razorpay Builders Day. Built **Cody**, a multi-turn tool-calling WhatsApp sales agent (Flask + Claude Haiku) that mirrors Hindi/Hinglish. Maintain the Career-Agents MCP server. Lead engineering across 10+ live projects.
+- **Stealth AI startup:** Co-founding and leading technical direction, building the product around production AI agents with guardrails, evals and human escalation.
+- **CodeMyFYP Academy:** Internship programme listed on the **AICTE National Internship Portal**. Multi-tenant EdTech SaaS with RBAC across 5 roles and PhonePe payments with idempotent, webhook-confirmed transactions. 40+ interns mentored.
+- **moneycase:** Scaled a link-monetization platform to **10,000+ users**, **10M+ links** and **100M+ page views** a month, with publisher revenue share and payouts.
 
 ---
 
@@ -206,22 +281,25 @@ career-agents path ai-engineer
 
 | Category | Achievement / Credential |
 | :--- | :--- |
-| **Competitive Programming** | 339+ problems solved on LeetCode (98 Easy, 176 Med, 65 Hard) with 93.13% acceptance rate |
+| **Competitive Programming** | 351+ LeetCode problems (104 Easy, 181 Medium, 66 Hard), 92.91% acceptance rate |
 | **Coding Contests** | 6-time winner & 3-time runner-up in Sadhana Coding Contests |
-| **Open Source** | Maintainer of `career-agents` npm package (3,400+ GitHub contributions across 57 repos) |
-| **Government Credibility** | CodeMyFYP Academy is officially listed on the AICTE National Internship Portal |
-| **Industry Simulations** | Walmart Global Tech Software Engineering Simulation (2026) |
-| **Industry Simulations** | JPMorgan Chase & Co. Software Engineering Simulation (2026) |
-| **Industry Simulations** | Skyscanner Front-End Engineering Simulation (2026) |
+| **Open Source** | 10,000+ GitHub contributions in the last year · 958 commits to Career-Agents in Aug 2026 · 898 commits across 9 repos in Nov 2026 |
+| **Startup Programs** | CodeMyFYP accepted into Anthropic's Claude Startup Program (2026) |
+| **Recognition** | CodeMyFYP Academy listed on the AICTE National Internship Portal |
+| **Certification** | NVIDIA Generative AI & LLMs — NVIDIA Deep Learning Institute (2025) |
+| **Certification** | Full Stack Web Development Professional Certificate — Meta (2024) |
+| **Certification** | PostgreSQL & Database Design Specialist — Oracle Academy (2024) |
+| **Job Simulations** | Walmart Global Tech · JPMorgan Chase & Co. · Skyscanner — Forage (2026) |
+| **Leadership** | Organized a state-level IT Fest for 100+ attendees |
 
 ---
 
 <p><img src="https://raw.githubusercontent.com/karthikrshet/karthikrshet/main/assets/icon-education.svg" width="20" height="20" align="absmiddle" alt="education icon" /> <code>karthik=# education</code></p>
 
-| Programme | Institution | Specialization | Years |
+| Programme | Institution | Location | Years |
 | :--- | :--- | :--- | :--- |
-| **Master of Computer Applications (MCA)** | Surana College (Autonomous), Bangalore University | AI & Machine Learning | 2023 — 2025 |
-| **Bachelor of Computer Applications (BCA)** | Global College of Management, Karnataka University | Computer Applications | 2020 — 2023 |
+| **Master of Computer Applications (MCA) — AI & Machine Learning** | Surana College (Autonomous), Bangalore University | Bengaluru | 2023 — 2025 |
+| **Bachelor of Computer Applications (BCA)** | Global College of Management, Karnataka University | Hubli | 2020 — 2023 |
 
 ---
 
@@ -256,19 +334,20 @@ career-agents path ai-engineer
 
 <div align="center">
 
+```text
+╔══════════════════════════════════════════════════════════════╗
+║  karthik=# SELECT next_step FROM you WHERE building = 'AI';  ║
+║                                                              ║
+║   ➜  hiring an AI engineer?      kartikrshet@gmail.com       ║
+║   ➜  want an agent built?        karthikshet.com/services    ║
+║   ➜  like the open source?       ★ star a repo · follow      ║
+╚══════════════════════════════════════════════════════════════╝
+```
+
 <h3>Let's build something.</h3>
 
-<p>Open to software engineering, full stack, and AI product collaboration.</p>
+<p>Open to AI engineering roles, agent-building projects and open-source collaboration.</p>
 
 <sub>karthikrshet · &copy; 2026 Karthik Rajesh Shet. All Rights Reserved.</sub>
 
 </div>
-<!-- Commit 13: Raw URLs -->
-<!-- Commit 22: Feature table -->
-<!-- Commit 23: Featured projects -->
-<!-- Commit 24: Experience impact -->
-<!-- Commit 25: Certifications table -->
-<!-- Commit 26: Education table -->
-<!-- Commit 27: Footer copyright -->
-<!-- Commit 31: Typography tags -->
-<!-- Commit 32: Final sync -->
