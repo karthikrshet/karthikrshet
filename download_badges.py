@@ -61,6 +61,11 @@ FALLBACK_PATHS = {
         ".75zm0 6v2.25c.62.66 3.02 1.5 7 1.5s6.38-.84 7-1.5v-2.25c-1.6.48-"
         "3.98.75-7 .75s-5.4-.27-7-.75z"
     ),
+    "mcp": (
+        "M12 2a3 3 0 1 1 0 6a3 3 0 1 1 0-6zM5 16a3 3 0 1 1 0 6a3 3 0 1 1 0-6z"
+        "m14 0a3 3 0 1 1 0 6a3 3 0 1 1 0-6zM11 8h2v4.2l5.2 3-1 1.7L12 14l-5.2 "
+        "2.9-1-1.7 5.2-3z"
+    ),
     "windows": (
         "M0 3.449L9.75 2.1v9.451H0zm10.949-1.508L24 0v11.4H10.949zM0 12.6h9.75"
         "v9.451L0 20.699zM10.949 12.6H24V24l-12.9-1.801z"
@@ -107,12 +112,25 @@ TECH_BADGES = {
     "vscode": ("VS Code", "visualstudiocode"),
     "fastify": ("Fastify", "fastify"),
     "kotlin": ("Kotlin", "kotlin"),
+    "claude": ("Claude", "claude"),
+    "anthropic": ("Anthropic API", "anthropic"),
+    "mcp": ("MCP", "mcp"),
+    "langchain": ("LangChain", "langchain"),
+    "fastapi": ("FastAPI", "fastapi"),
+    "flask": ("Flask", "flask"),
+    "sqlite": ("SQLite", "sqlite"),
+    "vercel": ("Vercel", "vercel"),
+    "render": ("Render", "render"),
+    "pytest": ("pytest", "pytest"),
+    "vitest": ("Vitest", "vitest"),
+    "jest": ("Jest", "jest"),
+    "pnpm": ("pnpm", "pnpm"),
 }
 
 META_BADGES = {
     "company": ("COMPANY", "CodeMyFYP"),
-    "role": ("ROLE", "Software Engineer & Founder"),
-    "focus": ("FOCUS", "AI & Full Stack"),
+    "role": ("ROLE", "Applied AI Engineer & Founder"),
+    "focus": ("FOCUS", "AI Agents · MCP · RAG"),
 }
 
 

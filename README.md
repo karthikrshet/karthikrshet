@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:2563eb,100:7c3aed&text=Karthik%20Rajesh%20Shet&fontColor=ffffff&fontSize=40&fontAlignY=38&desc=Applied%20AI%20Engineer%20•%20Founder%20%40%20CodeMyFYP%20•%20AI%20Agents%20%26%20MCP%20Servers&descAlignY=58&descSize=15&animation=fadeIn" width="720" height="auto" alt="Karthik Rajesh Shet" />
+<img src="https://raw.githubusercontent.com/karthikrshet/karthikrshet/main/assets/header.svg?v=5" width="720" height="auto" alt="Karthik Rajesh Shet — Terminal Header" />
 
 <br /><br />
 
@@ -27,13 +27,9 @@
 
 <br /><br />
 
-<img src="https://raw.githubusercontent.com/karthikrshet/karthikrshet/main/assets/header.svg" width="720" height="auto" alt="Karthik Rajesh Shet — Terminal Header" />
-
-<br /><br />
-
-<img src="https://raw.githubusercontent.com/karthikrshet/karthikrshet/main/assets/badges/badge-company.svg" height="26" alt="CodeMyFYP" />
-<img src="https://raw.githubusercontent.com/karthikrshet/karthikrshet/main/assets/badges/badge-role.svg" height="26" alt="AI Engineer & Founder" />
-<img src="https://raw.githubusercontent.com/karthikrshet/karthikrshet/main/assets/badges/badge-focus.svg" height="26" alt="AI Agents & MCP" />
+<img src="https://raw.githubusercontent.com/karthikrshet/karthikrshet/main/assets/badges/badge-company.svg?v=5" height="26" alt="CodeMyFYP" />
+<img src="https://raw.githubusercontent.com/karthikrshet/karthikrshet/main/assets/badges/badge-role.svg?v=5" height="26" alt="Applied AI Engineer & Founder" />
+<img src="https://raw.githubusercontent.com/karthikrshet/karthikrshet/main/assets/badges/badge-focus.svg?v=5" height="26" alt="AI Agents, MCP, RAG" />
 
 <br /><br />
 
@@ -59,7 +55,7 @@ karthik@bengaluru:~$ neofetch
   │ guardrails in code   │   Shipped .... 10+ open-source agent systems
   │ evals before launch  │   Tests ...... 2,000+ automated, no API key
   │ humans on escalation │   Commits .... 10,000+ contributions / year
-  └──────────────────────┘   Status ..... open to AI engineering roles ●
+  └──────────────────────┘   Status ..... open to AI engineering roles
 ```
 
 ---
@@ -104,26 +100,76 @@ karthik@bengaluru:~$ neofetch
 
 <p><img src="https://raw.githubusercontent.com/karthikrshet/karthikrshet/main/assets/icon-stack.svg" width="20" height="20" align="absmiddle" alt="stack icon" /> <code>karthik=# stack</code></p>
 
-**AI & LLM Engineering**  
-`Claude API` · `OpenAI API` · `Gemini API` · `Model Context Protocol (MCP)` · `Agentic AI` · `Multi-Turn Tool-Calling` · `RAG` · `pgvector` · `LangChain` · `LangGraph` · `LLM Evals` · `Prompt Engineering`
+**AI & LLM Engineering**
 
-**Languages & Frontend**  
-`Python` · `TypeScript` · `JavaScript` · `Java` · `Kotlin` · `SQL` · `React.js` · `Next.js` · `Tailwind CSS` · `Jetpack Compose`
+<img src="https://raw.githubusercontent.com/karthikrshet/karthikrshet/main/assets/badges/badge-claude.svg?v=5" height="24" alt="claude" />
+<img src="https://raw.githubusercontent.com/karthikrshet/karthikrshet/main/assets/badges/badge-anthropic.svg?v=5" height="24" alt="anthropic" />
+<img src="https://raw.githubusercontent.com/karthikrshet/karthikrshet/main/assets/badges/badge-openai.svg?v=5" height="24" alt="openai" />
+<img src="https://raw.githubusercontent.com/karthikrshet/karthikrshet/main/assets/badges/badge-gemini.svg?v=5" height="24" alt="gemini" />
+<img src="https://raw.githubusercontent.com/karthikrshet/karthikrshet/main/assets/badges/badge-mcp.svg?v=5" height="24" alt="mcp" />
+<img src="https://raw.githubusercontent.com/karthikrshet/karthikrshet/main/assets/badges/badge-langchain.svg?v=5" height="24" alt="langchain" />
 
-**Backend & Distributed Systems**  
-`Node.js` · `Express.js` · `Fastify` · `FastAPI` · `Flask` · `REST APIs` · `GraphQL` · `Microservices` · `BullMQ` · `Webhooks` · `Idempotent APIs`
+`Agentic AI` · `Multi-Turn Tool-Calling` · `RAG` · `pgvector` · `LangGraph` · `LLM Evals` · `Prompt Engineering`
 
-**Databases & Storage**  
-`PostgreSQL` · `MongoDB` · `MySQL` · `Redis` · `SQLite` · `Prisma ORM` · `Schema Design` · `Query Optimization`
+**Languages**
 
-**Cloud, DevOps & Testing**  
-`AWS` · `Docker` · `GitHub Actions` · `Vercel` · `Render` · `Linux` · `Nginx` · `pytest` · `Vitest` · `Playwright` · `Jest`
+<img src="https://raw.githubusercontent.com/karthikrshet/karthikrshet/main/assets/badges/badge-python.svg?v=5" height="24" alt="python" />
+<img src="https://raw.githubusercontent.com/karthikrshet/karthikrshet/main/assets/badges/badge-typescript.svg?v=5" height="24" alt="typescript" />
+<img src="https://raw.githubusercontent.com/karthikrshet/karthikrshet/main/assets/badges/badge-javascript.svg?v=5" height="24" alt="javascript" />
+<img src="https://raw.githubusercontent.com/karthikrshet/karthikrshet/main/assets/badges/badge-java.svg?v=5" height="24" alt="java" />
+<img src="https://raw.githubusercontent.com/karthikrshet/karthikrshet/main/assets/badges/badge-kotlin.svg?v=5" height="24" alt="kotlin" />
 
+**Frontend**
+
+<img src="https://raw.githubusercontent.com/karthikrshet/karthikrshet/main/assets/badges/badge-nextjs.svg?v=5" height="24" alt="nextjs" />
+<img src="https://raw.githubusercontent.com/karthikrshet/karthikrshet/main/assets/badges/badge-react.svg?v=5" height="24" alt="react" />
+<img src="https://raw.githubusercontent.com/karthikrshet/karthikrshet/main/assets/badges/badge-tailwind.svg?v=5" height="24" alt="tailwind" />
+<img src="https://raw.githubusercontent.com/karthikrshet/karthikrshet/main/assets/badges/badge-html.svg?v=5" height="24" alt="html" />
+<img src="https://raw.githubusercontent.com/karthikrshet/karthikrshet/main/assets/badges/badge-css.svg?v=5" height="24" alt="css" />
+
+**Backend**
+
+<img src="https://raw.githubusercontent.com/karthikrshet/karthikrshet/main/assets/badges/badge-nodejs.svg?v=5" height="24" alt="nodejs" />
+<img src="https://raw.githubusercontent.com/karthikrshet/karthikrshet/main/assets/badges/badge-express.svg?v=5" height="24" alt="express" />
+<img src="https://raw.githubusercontent.com/karthikrshet/karthikrshet/main/assets/badges/badge-fastify.svg?v=5" height="24" alt="fastify" />
+<img src="https://raw.githubusercontent.com/karthikrshet/karthikrshet/main/assets/badges/badge-fastapi.svg?v=5" height="24" alt="fastapi" />
+<img src="https://raw.githubusercontent.com/karthikrshet/karthikrshet/main/assets/badges/badge-flask.svg?v=5" height="24" alt="flask" />
+
+`REST APIs` · `GraphQL` · `Microservices` · `BullMQ` · `Webhooks` · `Idempotent APIs`
+
+**Databases**
+
+<img src="https://raw.githubusercontent.com/karthikrshet/karthikrshet/main/assets/badges/badge-postgresql.svg?v=5" height="24" alt="postgresql" />
+<img src="https://raw.githubusercontent.com/karthikrshet/karthikrshet/main/assets/badges/badge-mongodb.svg?v=5" height="24" alt="mongodb" />
+<img src="https://raw.githubusercontent.com/karthikrshet/karthikrshet/main/assets/badges/badge-mysql.svg?v=5" height="24" alt="mysql" />
+<img src="https://raw.githubusercontent.com/karthikrshet/karthikrshet/main/assets/badges/badge-redis.svg?v=5" height="24" alt="redis" />
+<img src="https://raw.githubusercontent.com/karthikrshet/karthikrshet/main/assets/badges/badge-sqlite.svg?v=5" height="24" alt="sqlite" />
+<img src="https://raw.githubusercontent.com/karthikrshet/karthikrshet/main/assets/badges/badge-prisma.svg?v=5" height="24" alt="prisma" />
+
+**Cloud & DevOps**
+
+<img src="https://raw.githubusercontent.com/karthikrshet/karthikrshet/main/assets/badges/badge-aws.svg?v=5" height="24" alt="aws" />
+<img src="https://raw.githubusercontent.com/karthikrshet/karthikrshet/main/assets/badges/badge-docker.svg?v=5" height="24" alt="docker" />
+<img src="https://raw.githubusercontent.com/karthikrshet/karthikrshet/main/assets/badges/badge-githubactions.svg?v=5" height="24" alt="githubactions" />
+<img src="https://raw.githubusercontent.com/karthikrshet/karthikrshet/main/assets/badges/badge-vercel.svg?v=5" height="24" alt="vercel" />
+<img src="https://raw.githubusercontent.com/karthikrshet/karthikrshet/main/assets/badges/badge-render.svg?v=5" height="24" alt="render" />
+<img src="https://raw.githubusercontent.com/karthikrshet/karthikrshet/main/assets/badges/badge-linux.svg?v=5" height="24" alt="linux" />
+<img src="https://raw.githubusercontent.com/karthikrshet/karthikrshet/main/assets/badges/badge-nginx.svg?v=5" height="24" alt="nginx" />
+
+**Testing & Tools**
+
+<img src="https://raw.githubusercontent.com/karthikrshet/karthikrshet/main/assets/badges/badge-pytest.svg?v=5" height="24" alt="pytest" />
+<img src="https://raw.githubusercontent.com/karthikrshet/karthikrshet/main/assets/badges/badge-vitest.svg?v=5" height="24" alt="vitest" />
+<img src="https://raw.githubusercontent.com/karthikrshet/karthikrshet/main/assets/badges/badge-jest.svg?v=5" height="24" alt="jest" />
+<img src="https://raw.githubusercontent.com/karthikrshet/karthikrshet/main/assets/badges/badge-postman.svg?v=5" height="24" alt="postman" />
+<img src="https://raw.githubusercontent.com/karthikrshet/karthikrshet/main/assets/badges/badge-git.svg?v=5" height="24" alt="git" />
+<img src="https://raw.githubusercontent.com/karthikrshet/karthikrshet/main/assets/badges/badge-pnpm.svg?v=5" height="24" alt="pnpm" />
+<img src="https://raw.githubusercontent.com/karthikrshet/karthikrshet/main/assets/badges/badge-vscode.svg?v=5" height="24" alt="vscode" />
 ---
 
 <p><img src="https://raw.githubusercontent.com/karthikrshet/karthikrshet/main/assets/icon-works.svg" width="20" height="20" align="absmiddle" alt="works icon" /> <code>karthik=# flagship projects</code></p>
 
-### 🧭 Career-Agents — the open-source AI Career Operating System
+### Career-Agents — the open-source AI Career Operating System
 
 An open-source AI platform, global CLI and production **MCP server** that helps students, developers and professionals optimize resumes, prepare for interviews, analyze job fit and plan career paths with specialized agents.
 
@@ -148,7 +194,7 @@ career-agents path ai-engineer
 
 [Repository](https://github.com/karthikrshet/Career-Agents) · [NPM package](https://www.npmjs.com/package/career-agents)
 
-### 💳 SandPay — every Indian payment gateway on localhost
+### SandPay — every Indian payment gateway on localhost
 
 An open-source emulator of **15 payment gateways** (Razorpay, PhonePe, Cashfree, PayU, Paytm, CCAvenue, BillDesk, Stripe, PayPal and more) with UPI AutoPay, payment links, outage simulation and a cross-gateway compatibility suite. **984 automated tests**, **75/75** compatibility checks.
 
@@ -296,25 +342,10 @@ An open-source emulator of **15 payment gateways** (Razorpay, PhonePe, Cashfree,
 
 <p><img src="https://raw.githubusercontent.com/karthikrshet/karthikrshet/main/assets/icon-education.svg" width="20" height="20" align="absmiddle" alt="education icon" /> <code>karthik=# education</code></p>
 
-| Programme | Institution | Location | Years |
-| :--- | :--- | :--- | :--- |
-| **Master of Computer Applications (MCA) — AI & Machine Learning** | Surana College (Autonomous), Bangalore University | Bengaluru | 2023 — 2025 |
-| **Bachelor of Computer Applications (BCA)** | Global College of Management, Karnataka University | Hubli | 2020 — 2023 |
-
----
-
-<p><img src="https://raw.githubusercontent.com/karthikrshet/karthikrshet/main/assets/icon-activity.svg" width="20" height="20" align="absmiddle" alt="activity icon" /> <code>karthik=# analytics</code></p>
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=karthikrshet&theme=tokyo-night&hide_border=true&area=true" width="720" alt="GitHub Activity Graph" />
-
-<br /><br />
-
-<img src="https://github-readme-stats.vercel.app/api?username=karthikrshet&show_icons=true&theme=tokyo-night&hide_border=true" height="170" alt="GitHub Stats" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=karthikrshet&layout=compact&theme=tokyo-night&hide_border=true" height="170" alt="Top Languages" />
-
-</div>
+| Programme | Institution | Years |
+| :--- | :--- | :--- |
+| **MCA, AI & Machine Learning** | Surana College (Autonomous), Bangalore University, Bengaluru | 2023–25 |
+| **BCA** | Global College of Management, Karnataka University, Hubli | 2020–23 |
 
 ---
 
@@ -338,9 +369,9 @@ An open-source emulator of **15 payment gateways** (Razorpay, PhonePe, Cashfree,
 ╔══════════════════════════════════════════════════════════════╗
 ║  karthik=# SELECT next_step FROM you WHERE building = 'AI';  ║
 ║                                                              ║
-║   ➜  hiring an AI engineer?      kartikrshet@gmail.com       ║
-║   ➜  want an agent built?        karthikshet.com/services    ║
-║   ➜  like the open source?       ★ star a repo · follow      ║
+║   >  hiring an AI engineer?      kartikrshet@gmail.com       ║
+║   >  want an agent built?        karthikshet.com/services    ║
+║   >  like the open source?       star a repo · follow        ║
 ╚══════════════════════════════════════════════════════════════╝
 ```
 
