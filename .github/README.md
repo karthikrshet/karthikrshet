@@ -353,11 +353,11 @@ An open-source emulator of **15 payment gateways** (Razorpay, PhonePe, Cashfree,
 
 <!-- CONTRIB_START -->
 <ul>
+  <li><b>Dec 04, 2026</b> &nbsp;Merged pull request #2 in <b>karthikrshet</b> &nbsp;&middot;&nbsp; <a href='https://github.com/karthikrshet/karthikrshet'>repo</a></li>
+  <li><b>Dec 04, 2026</b> &nbsp;Opened pull request #2 in <b>karthikrshet</b> &nbsp;&middot;&nbsp; <a href='https://github.com/karthikrshet/karthikrshet'>repo</a></li>
   <li><b>Dec 04, 2026</b> &nbsp;Merged pull request #1 in <b>karthikrshet</b> &nbsp;&middot;&nbsp; <a href='https://github.com/karthikrshet/karthikrshet'>repo</a></li>
   <li><b>Dec 04, 2026</b> &nbsp;Opened pull request #1 in <b>karthikrshet</b> &nbsp;&middot;&nbsp; <a href='https://github.com/karthikrshet/karthikrshet'>repo</a></li>
   <li><b>Dec 02, 2026</b> &nbsp;Starred <b>saarthi</b> &nbsp;&middot;&nbsp; <a href='https://github.com/karthikrshet/saarthi'>repo</a></li>
-  <li><b>Nov 30, 2026</b> &nbsp;Pushed to <code>main</code> on <b>saarthi</b> &nbsp;&middot;&nbsp; <a href='https://github.com/karthikrshet/saarthi'>repo</a></li>
-  <li><b>Nov 30, 2026</b> &nbsp;Pushed to <code>main</code> on <b>SandPay</b> &nbsp;&middot;&nbsp; <a href='https://github.com/karthikrshet/SandPay'>repo</a></li>
 </ul>
 <!-- CONTRIB_END -->
 
