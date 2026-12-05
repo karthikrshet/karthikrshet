@@ -231,11 +231,11 @@ An open-source emulator of **15 payment gateways** (Razorpay, PhonePe, Cashfree,
 <!-- PROJECTS_START -->
 | Project | Description | Stack | ★ |
 | :-- | :-- | :-- | --: |
+| **[x-agent-kit ↗](https://github.com/karthikrshet/x-agent-kit#readme)** | X agents & X (Twitter) automation for builders: AI growth team with daily autopilot, 13 skills, 8 agents an… | JavaScript | 3 |
 | **[tokray ↗](https://github.com/karthikrshet/tokray#readme)** | 🩻 X-ray your AI coding agents. Find wasted tokens in Claude Code, Codex, Gemini CLI & OpenCode, fix prompt-… | JavaScript | 1 |
 | **[aiskills ↗](https://github.com/karthikrshet/aiskills)** | Reusable, tool-agnostic AI engineering skills, workflows, and evaluation playbooks for AI coding agents. | Python | 4 |
 | **[SandPay ↗](https://github.com/karthikrshet/SandPay)** | Every Indian payment gateway on localhost: Razorpay, PhonePe, Cashfree, PayU & Paytm emulator with UPI, all… | TypeScript | 1 |
 | **[saarthi ↗](https://github.com/karthikrshet/saarthi#readme)** | The charioteer for your coding agents. 81 agents, 174 skills, 102 commands, 17 hooks, memory, a security sc… | JavaScript | 2 |
-| **[x-agent-kit ↗](https://github.com/karthikrshet/x-agent-kit#readme)** | X agents & X (Twitter) automation for builders: AI growth team with daily autopilot, 13 skills, 8 agents an… | JavaScript | 3 |
 | **[trailcut ↗](https://github.com/karthikrshet/trailcut)** | Plan the cheapest, tax-smart Regular → Direct mutual fund switch, lot by lot, from your CAS statement. AI a… | Python | 3 |
 | **[aegisheal ↗](https://github.com/karthikrshet/aegisheal)** | Agentic AI self-healing platform that monitors services, detects failures, finds the root cause with an AI… | JavaScript | 3 |
 | **[A-Hybrid-Symbolic-Neural-Framework-for-Interpretable-Decision-Support ↗](https://github.com/karthikrshet/A-Hybrid-Symbolic-Neural-Framework-for-Interpretable-Decision-Support)** | A multi-domain, multi-agent neuro-symbolic decision-support platform. Ask a question in plain language, the… | Python | 3 |
@@ -354,11 +354,11 @@ An open-source emulator of **15 payment gateways** (Razorpay, PhonePe, Cashfree,
 
 <!-- CONTRIB_START -->
 <ul>
-  <li><b>Dec 04, 2026</b> &nbsp;Starred <b>tokray</b> &nbsp;&middot;&nbsp; <a href='https://github.com/karthikrshet/tokray'>repo</a></li>
-  <li><b>Dec 04, 2026</b> &nbsp;Opened pull request #8 in <b>tokray</b> &nbsp;&middot;&nbsp; <a href='https://github.com/karthikrshet/tokray'>repo</a></li>
-  <li><b>Dec 04, 2026</b> &nbsp;Merged pull request #7 in <b>tokray</b> &nbsp;&middot;&nbsp; <a href='https://github.com/karthikrshet/tokray'>repo</a></li>
-  <li><b>Dec 04, 2026</b> &nbsp;Opened pull request #7 in <b>tokray</b> &nbsp;&middot;&nbsp; <a href='https://github.com/karthikrshet/tokray'>repo</a></li>
-  <li><b>Dec 04, 2026</b> &nbsp;Closed pull request #4 in <b>tokray</b> &nbsp;&middot;&nbsp; <a href='https://github.com/karthikrshet/tokray'>repo</a></li>
+  <li><b>Dec 04, 2026</b> &nbsp;Created branch in <b>tokray</b> &nbsp;&middot;&nbsp; <a href='https://github.com/karthikrshet/tokray'>repo</a></li>
+  <li><b>Dec 04, 2026</b> &nbsp;Pushed to <code>feat/timeline-problems-filter</code> on <b>session-recorder-chrome-extension</b> &nbsp;&middot;&nbsp; <a href='https://github.com/karthikrshet/session-recorder-chrome-extension'>repo</a></li>
+  <li><b>Dec 04, 2026</b> &nbsp;Opened pull request #125 in <b>session-recorder-chrome-extension</b> &nbsp;&middot;&nbsp; <a href='https://github.com/prooflinedev/session-recorder-chrome-extension'>repo</a></li>
+  <li><b>Dec 04, 2026</b> &nbsp;Opened pull request #124 in <b>session-recorder-chrome-extension</b> &nbsp;&middot;&nbsp; <a href='https://github.com/prooflinedev/session-recorder-chrome-extension'>repo</a></li>
+  <li><b>Dec 04, 2026</b> &nbsp;Opened pull request #123 in <b>session-recorder-chrome-extension</b> &nbsp;&middot;&nbsp; <a href='https://github.com/prooflinedev/session-recorder-chrome-extension'>repo</a></li>
 </ul>
 <!-- CONTRIB_END -->
 
