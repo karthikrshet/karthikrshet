@@ -231,6 +231,7 @@ An open-source emulator of **15 payment gateways** (Razorpay, PhonePe, Cashfree,
 <!-- PROJECTS_START -->
 | Project | Description | Stack | ★ |
 | :-- | :-- | :-- | --: |
+| **[seed-skill ↗](https://karthikrshet.github.io/seed-skill/)** | 13 Claude skills to take a startup from idea to funded: competitor research, market sizing, financial model… | Python | 2 |
 | **[saarthi ↗](https://github.com/karthikrshet/saarthi#readme)** | The charioteer for your coding agents. 81 agents, 174 skills, 102 commands, 17 hooks, memory, a security sc… | JavaScript | 2 |
 | **[aegisheal ↗](https://github.com/karthikrshet/aegisheal)** | Agentic AI self-healing platform that monitors services, detects failures, finds the root cause with an AI… | JavaScript | 3 |
 | **[agent-reliability ↗](https://github.com/karthikrshet/agent-reliability)** | Open-source reliability engineering platform for tool-using AI agents. Run stateful evaluations, determinis… | Python | 3 |
@@ -354,11 +355,11 @@ An open-source emulator of **15 payment gateways** (Razorpay, PhonePe, Cashfree,
 
 <!-- CONTRIB_START -->
 <ul>
+  <li><b>Dec 10, 2026</b> &nbsp;Starred <b>seed-skill</b> &nbsp;&middot;&nbsp; <a href='https://github.com/karthikrshet/seed-skill'>repo</a></li>
   <li><b>Dec 07, 2026</b> &nbsp;Created branch in <b>aegisheal</b> &nbsp;&middot;&nbsp; <a href='https://github.com/karthikrshet/aegisheal'>repo</a></li>
   <li><b>Dec 07, 2026</b> &nbsp;Pushed to <code>main</code> on <b>agent-reliability</b> &nbsp;&middot;&nbsp; <a href='https://github.com/karthikrshet/agent-reliability'>repo</a></li>
   <li><b>Dec 07, 2026</b> &nbsp;Created branch in <b>aegisheal</b> &nbsp;&middot;&nbsp; <a href='https://github.com/karthikrshet/aegisheal'>repo</a></li>
   <li><b>Dec 07, 2026</b> &nbsp;Pushed to <code>main</code> on <b>aegisheal</b> &nbsp;&middot;&nbsp; <a href='https://github.com/karthikrshet/aegisheal'>repo</a></li>
-  <li><b>Dec 07, 2026</b> &nbsp;Created branch in <b>aegisheal</b> &nbsp;&middot;&nbsp; <a href='https://github.com/karthikrshet/aegisheal'>repo</a></li>
 </ul>
 <!-- CONTRIB_END -->
 
