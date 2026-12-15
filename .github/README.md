@@ -231,14 +231,14 @@ An open-source emulator of **15 payment gateways** (Razorpay, PhonePe, Cashfree,
 <!-- PROJECTS_START -->
 | Project | Description | Stack | ★ |
 | :-- | :-- | :-- | --: |
-| **[ai-chatbot ↗](https://github.com/karthikrshet/ai-chatbot)** | — | JavaScript | 0 |
+| **[ai-chatbot ↗](https://github.com/karthikrshet/ai-chatbot#-quick-start)** | Secure, self-hosted AI chatbot for any website. One <script> tag, answers only from your content or crawled… | JavaScript | 1 |
 | **[x-agent-kit ↗](https://github.com/karthikrshet/x-agent-kit#readme)** | X agents & X (Twitter) automation for builders: AI growth team with daily autopilot, 13 skills, 8 agents an… | JavaScript | 4 |
 | **[seed-skill ↗](https://karthikrshet.github.io/seed-skill/)** | 13 Claude skills to take a startup from idea to funded: competitor research, market sizing, financial model… | Python | 2 |
 | **[saarthi ↗](https://github.com/karthikrshet/saarthi#readme)** | The charioteer for your coding agents. 81 agents, 174 skills, 102 commands, 17 hooks, memory, a security sc… | JavaScript | 2 |
 | **[aegisheal ↗](https://github.com/karthikrshet/aegisheal)** | Agentic AI self-healing platform that monitors services, detects failures, finds the root cause with an AI… | JavaScript | 3 |
 | **[agent-reliability ↗](https://github.com/karthikrshet/agent-reliability)** | Open-source reliability engineering platform for tool-using AI agents. Run stateful evaluations, determinis… | Python | 3 |
 | **[InvarPay ↗](https://github.com/karthikrshet/InvarPay)** | AI-native payment orchestration & reconciliation platform modeled on high-concurrency payment gateway archi… | Python | 3 |
-| **[SandPay ↗](https://github.com/karthikrshet/SandPay)** | Every Indian payment gateway on localhost: Razorpay, PhonePe, Cashfree, PayU & Paytm emulator with UPI, all… | TypeScript | 1 |
+| **[SandPay ↗](https://github.com/karthikrshet/SandPay)** | Every Indian payment gateway on localhost: Razorpay, PhonePe, Cashfree, PayU & Paytm emulator with UPI, all… | TypeScript | 2 |
 | **[Career-Agents ↗](https://github.com/karthikrshet/Career-Agents)** | The Open-Source AI Career Operating System. 167 Specialized AI Agents across 19 Divisions, Voice Lab (27 La… | TypeScript | 71 |
 | **[tokray ↗](https://github.com/karthikrshet/tokray#readme)** | 🩻 X-ray your AI coding agents. Find wasted tokens in Claude Code, Codex, Gemini CLI & OpenCode, fix prompt-… | JavaScript | 1 |
 | **[aiskills ↗](https://github.com/karthikrshet/aiskills)** | Reusable, tool-agnostic AI engineering skills, workflows, and evaluation playbooks for AI coding agents. | Python | 4 |
@@ -356,11 +356,11 @@ An open-source emulator of **15 payment gateways** (Razorpay, PhonePe, Cashfree,
 
 <!-- CONTRIB_START -->
 <ul>
+  <li><b>Dec 13, 2026</b> &nbsp;Pushed to <code>main</code> on <b>ai-chatbot</b> &nbsp;&middot;&nbsp; <a href='https://github.com/karthikrshet/ai-chatbot'>repo</a></li>
+  <li><b>Dec 14, 2026</b> &nbsp;Starred <b>ai-chatbot</b> &nbsp;&middot;&nbsp; <a href='https://github.com/karthikrshet/ai-chatbot'>repo</a></li>
+  <li><b>Dec 13, 2026</b> &nbsp;Created branch in <b>ai-chatbot</b> &nbsp;&middot;&nbsp; <a href='https://github.com/karthikrshet/ai-chatbot'>repo</a></li>
   <li><b>Dec 10, 2026</b> &nbsp;Pushed to <code>main</code> on <b>seed-skill</b> &nbsp;&middot;&nbsp; <a href='https://github.com/karthikrshet/seed-skill'>repo</a></li>
   <li><b>Dec 10, 2026</b> &nbsp;Starred <b>seed-skill</b> &nbsp;&middot;&nbsp; <a href='https://github.com/karthikrshet/seed-skill'>repo</a></li>
-  <li><b>Dec 07, 2026</b> &nbsp;Created branch in <b>aegisheal</b> &nbsp;&middot;&nbsp; <a href='https://github.com/karthikrshet/aegisheal'>repo</a></li>
-  <li><b>Dec 07, 2026</b> &nbsp;Pushed to <code>main</code> on <b>agent-reliability</b> &nbsp;&middot;&nbsp; <a href='https://github.com/karthikrshet/agent-reliability'>repo</a></li>
-  <li><b>Dec 07, 2026</b> &nbsp;Created branch in <b>aegisheal</b> &nbsp;&middot;&nbsp; <a href='https://github.com/karthikrshet/aegisheal'>repo</a></li>
 </ul>
 <!-- CONTRIB_END -->
 
