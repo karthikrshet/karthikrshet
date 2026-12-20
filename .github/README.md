@@ -231,6 +231,8 @@ An open-source emulator of **15 payment gateways** (Razorpay, PhonePe, Cashfree,
 <!-- PROJECTS_START -->
 | Project | Description | Stack | ★ |
 | :-- | :-- | :-- | --: |
+| **[ekam ↗](https://github.com/karthikrshet/ekam)** | — | TypeScript | 0 |
+| **[mcp-kavach ↗](https://pypi.org/project/mcp-kavach/)** | Security scanner for MCP servers, AI agent configs and skills. Finds leaked secrets, tool poisoning and hid… | Python | 1 |
 | **[x-agent-kit ↗](https://github.com/karthikrshet/x-agent-kit#readme)** | X agents & X (Twitter) automation for builders: AI growth team with daily autopilot, 13 skills, 8 agents an… | JavaScript | 4 |
 | **[ai-chatbot ↗](https://github.com/karthikrshet/ai-chatbot#-quick-start)** | Secure, self-hosted AI chatbot for any website. One <script> tag, answers only from your content or crawled… | JavaScript | 1 |
 | **[seed-skill ↗](https://karthikrshet.github.io/seed-skill/)** | 13 Claude skills to take a startup from idea to funded: competitor research, market sizing, financial model… | Python | 7 |
@@ -356,11 +358,11 @@ An open-source emulator of **15 payment gateways** (Razorpay, PhonePe, Cashfree,
 
 <!-- CONTRIB_START -->
 <ul>
-  <li><b>Dec 13, 2026</b> &nbsp;Pushed to <code>main</code> on <b>ai-chatbot</b> &nbsp;&middot;&nbsp; <a href='https://github.com/karthikrshet/ai-chatbot'>repo</a></li>
-  <li><b>Dec 14, 2026</b> &nbsp;Starred <b>ai-chatbot</b> &nbsp;&middot;&nbsp; <a href='https://github.com/karthikrshet/ai-chatbot'>repo</a></li>
-  <li><b>Dec 13, 2026</b> &nbsp;Created branch in <b>ai-chatbot</b> &nbsp;&middot;&nbsp; <a href='https://github.com/karthikrshet/ai-chatbot'>repo</a></li>
-  <li><b>Dec 10, 2026</b> &nbsp;Pushed to <code>main</code> on <b>seed-skill</b> &nbsp;&middot;&nbsp; <a href='https://github.com/karthikrshet/seed-skill'>repo</a></li>
-  <li><b>Dec 10, 2026</b> &nbsp;Starred <b>seed-skill</b> &nbsp;&middot;&nbsp; <a href='https://github.com/karthikrshet/seed-skill'>repo</a></li>
+  <li><b>Dec 19, 2026</b> &nbsp;Released v0.3.0 on <b>mcp-kavach</b> &nbsp;&middot;&nbsp; <a href='https://github.com/karthikrshet/mcp-kavach'>repo</a></li>
+  <li><b>Dec 19, 2026</b> &nbsp;Merged pull request #3 in <b>mcp-kavach</b> &nbsp;&middot;&nbsp; <a href='https://github.com/karthikrshet/mcp-kavach'>repo</a></li>
+  <li><b>Dec 19, 2026</b> &nbsp;Opened pull request #3 in <b>mcp-kavach</b> &nbsp;&middot;&nbsp; <a href='https://github.com/karthikrshet/mcp-kavach'>repo</a></li>
+  <li><b>Dec 19, 2026</b> &nbsp;Starred <b>mcp-kavach</b> &nbsp;&middot;&nbsp; <a href='https://github.com/karthikrshet/mcp-kavach'>repo</a></li>
+  <li><b>Dec 19, 2026</b> &nbsp;Released v0.2.0 on <b>mcp-kavach</b> &nbsp;&middot;&nbsp; <a href='https://github.com/karthikrshet/mcp-kavach'>repo</a></li>
 </ul>
 <!-- CONTRIB_END -->
 
