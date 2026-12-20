@@ -358,11 +358,11 @@ An open-source emulator of **15 payment gateways** (Razorpay, PhonePe, Cashfree,
 
 <!-- CONTRIB_START -->
 <ul>
+  <li><b>Dec 19, 2026</b> &nbsp;Pushed to <code>main</code> on <b>ekam</b> &nbsp;&middot;&nbsp; <a href='https://github.com/karthikrshet/ekam'>repo</a></li>
   <li><b>Dec 19, 2026</b> &nbsp;Released v0.3.0 on <b>mcp-kavach</b> &nbsp;&middot;&nbsp; <a href='https://github.com/karthikrshet/mcp-kavach'>repo</a></li>
   <li><b>Dec 19, 2026</b> &nbsp;Merged pull request #3 in <b>mcp-kavach</b> &nbsp;&middot;&nbsp; <a href='https://github.com/karthikrshet/mcp-kavach'>repo</a></li>
   <li><b>Dec 19, 2026</b> &nbsp;Opened pull request #3 in <b>mcp-kavach</b> &nbsp;&middot;&nbsp; <a href='https://github.com/karthikrshet/mcp-kavach'>repo</a></li>
   <li><b>Dec 19, 2026</b> &nbsp;Starred <b>mcp-kavach</b> &nbsp;&middot;&nbsp; <a href='https://github.com/karthikrshet/mcp-kavach'>repo</a></li>
-  <li><b>Dec 19, 2026</b> &nbsp;Released v0.2.0 on <b>mcp-kavach</b> &nbsp;&middot;&nbsp; <a href='https://github.com/karthikrshet/mcp-kavach'>repo</a></li>
 </ul>
 <!-- CONTRIB_END -->
 
