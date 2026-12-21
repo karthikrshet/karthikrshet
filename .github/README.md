@@ -231,8 +231,13 @@ An open-source emulator of **15 payment gateways** (Razorpay, PhonePe, Cashfree,
 <!-- PROJECTS_START -->
 | Project | Description | Stack | ★ |
 | :-- | :-- | :-- | --: |
-| **[ekam ↗](https://github.com/karthikrshet/ekam)** | — | TypeScript | 0 |
-| **[mcp-kavach ↗](https://pypi.org/project/mcp-kavach/)** | Security scanner for MCP servers, AI agent configs and skills. Finds leaked secrets, tool poisoning and hid… | Python | 1 |
+| **[mcp-kavach ↗](https://karthikshet.com/repos/mcp-kavach-mcp-security-scanner-prompt-injection-secrets)** | Security scanner for MCP servers, AI agent configs and skills. Finds leaked secrets, tool poisoning and hid… | Python | 1 |
+| **[awesome-indian-payments ↗](https://karthikshet.com/repos)** | Curated list for Indian payments developers: Razorpay, PhonePe, Cashfree, Paytm, PayU SDKs, UPI QR and deep… | — | 1 |
+| **[awesome-coding-agents ↗](https://karthikshet.com/repos)** | Curated list of open-source AI coding agents: Claude Code, Codex, Gemini CLI, OpenCode, Aider, OpenHands, S… | — | 1 |
+| **[awesome-claude-skills ↗](https://karthikshet.com/repos)** | Curated list of Claude skills, Claude Code plugins and SKILL.md agent skills for coding, design, writing, m… | — | 1 |
+| **[awesome-ai-agent-reliability ↗](https://karthikshet.com/repos)** | Curated list of AI agent reliability tools: durable execution, idempotent tool calls, LLM evals, agent benc… | — | 1 |
+| **[awesome-mcp-security ↗](https://karthikshet.com/repos)** | Curated list of MCP security tools: MCP scanners, agent skill scanners, MCP gateways, AI guardrails, prompt… | — | 1 |
+| **[ekam ↗](https://github.com/karthikrshet/ekam)** | Ekam is a drop-in proxy for any MCP server that makes every side effect happen once per intent: a charge, a… | TypeScript | 1 |
 | **[x-agent-kit ↗](https://github.com/karthikrshet/x-agent-kit#readme)** | X agents & X (Twitter) automation for builders: AI growth team with daily autopilot, 13 skills, 8 agents an… | JavaScript | 4 |
 | **[ai-chatbot ↗](https://github.com/karthikrshet/ai-chatbot#-quick-start)** | Secure, self-hosted AI chatbot for any website. One <script> tag, answers only from your content or crawled… | JavaScript | 1 |
 | **[seed-skill ↗](https://karthikrshet.github.io/seed-skill/)** | 13 Claude skills to take a startup from idea to funded: competitor research, market sizing, financial model… | Python | 8 |
@@ -241,7 +246,7 @@ An open-source emulator of **15 payment gateways** (Razorpay, PhonePe, Cashfree,
 | **[agent-reliability ↗](https://github.com/karthikrshet/agent-reliability)** | Open-source reliability engineering platform for tool-using AI agents. Run stateful evaluations, determinis… | Python | 3 |
 | **[InvarPay ↗](https://github.com/karthikrshet/InvarPay)** | AI-native payment orchestration & reconciliation platform modeled on high-concurrency payment gateway archi… | Python | 3 |
 | **[SandPay ↗](https://github.com/karthikrshet/SandPay)** | Every Indian payment gateway on localhost: Razorpay, PhonePe, Cashfree, PayU & Paytm emulator with UPI, all… | TypeScript | 2 |
-| **[Career-Agents ↗](https://github.com/karthikrshet/Career-Agents)** | The Open-Source AI Career Operating System. 167 Specialized AI Agents across 19 Divisions, Voice Lab (27 La… | TypeScript | 71 |
+| **[Career-Agents ↗](https://github.com/karthikrshet/Career-Agents)** | The Open-Source AI Career Operating System. 167 Specialized AI Agents across 19 Divisions, Voice Lab (27 La… | TypeScript | 72 |
 | **[tokray ↗](https://github.com/karthikrshet/tokray#readme)** | 🩻 X-ray your AI coding agents. Find wasted tokens in Claude Code, Codex, Gemini CLI & OpenCode, fix prompt-… | JavaScript | 1 |
 | **[aiskills ↗](https://github.com/karthikrshet/aiskills)** | Reusable, tool-agnostic AI engineering skills, workflows, and evaluation playbooks for AI coding agents. | Python | 4 |
 | **[trailcut ↗](https://github.com/karthikrshet/trailcut)** | Plan the cheapest, tax-smart Regular → Direct mutual fund switch, lot by lot, from your CAS statement. AI a… | Python | 3 |
@@ -358,11 +363,11 @@ An open-source emulator of **15 payment gateways** (Razorpay, PhonePe, Cashfree,
 
 <!-- CONTRIB_START -->
 <ul>
-  <li><b>Dec 19, 2026</b> &nbsp;Pushed to <code>main</code> on <b>mcp-kavach</b> &nbsp;&middot;&nbsp; <a href='https://github.com/karthikrshet/mcp-kavach'>repo</a></li>
-  <li><b>Dec 19, 2026</b> &nbsp;Pushed to <code>main</code> on <b>ekam</b> &nbsp;&middot;&nbsp; <a href='https://github.com/karthikrshet/ekam'>repo</a></li>
-  <li><b>Dec 19, 2026</b> &nbsp;Pushed to <code>main</code> on <b>mcp-kavach</b> &nbsp;&middot;&nbsp; <a href='https://github.com/karthikrshet/mcp-kavach'>repo</a></li>
-  <li><b>Dec 19, 2026</b> &nbsp;Created branch in <b>mcp-kavach</b> &nbsp;&middot;&nbsp; <a href='https://github.com/karthikrshet/mcp-kavach'>repo</a></li>
-  <li><b>Dec 19, 2026</b> &nbsp;Created branch in <b>ekam</b> &nbsp;&middot;&nbsp; <a href='https://github.com/karthikrshet/ekam'>repo</a></li>
+  <li><b>Dec 21, 2026</b> &nbsp;Merged pull request #6 in <b>mcp-kavach</b> &nbsp;&middot;&nbsp; <a href='https://github.com/karthikrshet/mcp-kavach'>repo</a></li>
+  <li><b>Dec 21, 2026</b> &nbsp;Merged pull request #5 in <b>mcp-kavach</b> &nbsp;&middot;&nbsp; <a href='https://github.com/karthikrshet/mcp-kavach'>repo</a></li>
+  <li><b>Dec 21, 2026</b> &nbsp;Opened pull request #8 in <b>mcp-kavach</b> &nbsp;&middot;&nbsp; <a href='https://github.com/karthikrshet/mcp-kavach'>repo</a></li>
+  <li><b>Dec 21, 2026</b> &nbsp;Opened pull request #7 in <b>mcp-kavach</b> &nbsp;&middot;&nbsp; <a href='https://github.com/karthikrshet/mcp-kavach'>repo</a></li>
+  <li><b>Dec 21, 2026</b> &nbsp;Opened pull request #6 in <b>mcp-kavach</b> &nbsp;&middot;&nbsp; <a href='https://github.com/karthikrshet/mcp-kavach'>repo</a></li>
 </ul>
 <!-- CONTRIB_END -->
 
