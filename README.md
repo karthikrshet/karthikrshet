@@ -231,6 +231,7 @@ An open-source emulator of **15 payment gateways** (Razorpay, PhonePe, Cashfree,
 <!-- PROJECTS_START -->
 | Project | Description | Stack | ★ |
 | :-- | :-- | :-- | --: |
+| **[rickshaw-royale ↗](https://karthikrshet.github.io/rickshaw-royale/)** | Browser battle royale set around MG Road, Bengaluru. Three.js, no install, no game engine. | HTML | 1 |
 | **[mcp-kavach ↗](https://karthikshet.com/repos/mcp-kavach-mcp-security-scanner-prompt-injection-secrets)** | Security scanner for MCP servers, AI agent configs and skills. Finds leaked secrets, tool poisoning and hid… | Python | 1 |
 | **[awesome-indian-payments ↗](https://karthikshet.com/repos)** | Curated list for Indian payments developers: Razorpay, PhonePe, Cashfree, Paytm, PayU SDKs, UPI QR and deep… | — | 1 |
 | **[awesome-coding-agents ↗](https://karthikshet.com/repos)** | Curated list of open-source AI coding agents: Claude Code, Codex, Gemini CLI, OpenCode, Aider, OpenHands, S… | — | 1 |
@@ -240,7 +241,7 @@ An open-source emulator of **15 payment gateways** (Razorpay, PhonePe, Cashfree,
 | **[ekam ↗](https://github.com/karthikrshet/ekam)** | Ekam is a drop-in proxy for any MCP server that makes every side effect happen once per intent: a charge, a… | TypeScript | 1 |
 | **[x-agent-kit ↗](https://github.com/karthikrshet/x-agent-kit#readme)** | X agents & X (Twitter) automation for builders: AI growth team with daily autopilot, 13 skills, 8 agents an… | JavaScript | 4 |
 | **[ai-chatbot ↗](https://github.com/karthikrshet/ai-chatbot#-quick-start)** | Secure, self-hosted AI chatbot for any website. One <script> tag, answers only from your content or crawled… | JavaScript | 1 |
-| **[seed-skill ↗](https://karthikrshet.github.io/seed-skill/)** | 13 Claude skills to take a startup from idea to funded: competitor research, market sizing, financial model… | Python | 8 |
+| **[seed-skill ↗](https://karthikrshet.github.io/seed-skill/)** | 13 Claude skills to take a startup from idea to funded: competitor research, market sizing, financial model… | Python | 9 |
 | **[saarthi ↗](https://github.com/karthikrshet/saarthi#readme)** | The charioteer for your coding agents. 81 agents, 174 skills, 102 commands, 17 hooks, memory, a security sc… | JavaScript | 2 |
 | **[aegisheal ↗](https://github.com/karthikrshet/aegisheal)** | Agentic AI self-healing platform that monitors services, detects failures, finds the root cause with an AI… | JavaScript | 3 |
 | **[agent-reliability ↗](https://github.com/karthikrshet/agent-reliability)** | Open-source reliability engineering platform for tool-using AI agents. Run stateful evaluations, determinis… | Python | 3 |
@@ -363,11 +364,11 @@ An open-source emulator of **15 payment gateways** (Razorpay, PhonePe, Cashfree,
 
 <!-- CONTRIB_START -->
 <ul>
-  <li><b>Dec 22, 2026</b> &nbsp;Merged pull request #9 in <b>mcp-kavach</b> &nbsp;&middot;&nbsp; <a href='https://github.com/karthikrshet/mcp-kavach'>repo</a></li>
-  <li><b>Dec 22, 2026</b> &nbsp;Opened pull request #9 in <b>mcp-kavach</b> &nbsp;&middot;&nbsp; <a href='https://github.com/karthikrshet/mcp-kavach'>repo</a></li>
-  <li><b>Dec 22, 2026</b> &nbsp;Released v1.1.0 on <b>mcp-kavach</b> &nbsp;&middot;&nbsp; <a href='https://github.com/karthikrshet/mcp-kavach'>repo</a></li>
-  <li><b>Dec 21, 2026</b> &nbsp;Merged pull request #8 in <b>mcp-kavach</b> &nbsp;&middot;&nbsp; <a href='https://github.com/karthikrshet/mcp-kavach'>repo</a></li>
-  <li><b>Dec 21, 2026</b> &nbsp;Merged pull request #7 in <b>mcp-kavach</b> &nbsp;&middot;&nbsp; <a href='https://github.com/karthikrshet/mcp-kavach'>repo</a></li>
+  <li><b>Dec 22, 2026</b> &nbsp;Starred <b>rickshaw-royale</b> &nbsp;&middot;&nbsp; <a href='https://github.com/karthikrshet/rickshaw-royale'>repo</a></li>
+  <li><b>Dec 21, 2026</b> &nbsp;Pushed to <code>feat/live-scan</code> on <b>mcp-kavach</b> &nbsp;&middot;&nbsp; <a href='https://github.com/karthikrshet/mcp-kavach'>repo</a></li>
+  <li><b>Dec 21, 2026</b> &nbsp;Created branch in <b>mcp-kavach</b> &nbsp;&middot;&nbsp; <a href='https://github.com/karthikrshet/mcp-kavach'>repo</a></li>
+  <li><b>Dec 21, 2026</b> &nbsp;Pushed to <code>main</code> on <b>mcp-kavach</b> &nbsp;&middot;&nbsp; <a href='https://github.com/karthikrshet/mcp-kavach'>repo</a></li>
+  <li><b>Dec 21, 2026</b> &nbsp;Pushed to <code>main</code> on <b>awesome-mcp-security</b> &nbsp;&middot;&nbsp; <a href='https://github.com/karthikrshet/awesome-mcp-security'>repo</a></li>
 </ul>
 <!-- CONTRIB_END -->
 
