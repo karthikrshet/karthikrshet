@@ -37,6 +37,17 @@
 <img src="https://raw.githubusercontent.com/karthikrshet/karthikrshet/main/assets/stat-languages.svg?v=3" width="720" height="auto" alt="Top languages" />
 <img src="https://raw.githubusercontent.com/karthikrshet/karthikrshet/main/assets/stat-heatmap.svg?v=3" width="720" height="auto" alt="Contribution heatmap" />
 
+<br /><br />
+
+<a href="https://github.com/karthikrshet/gitkolam">
+<picture>
+<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/karthikrshet/karthikrshet/output/kolam-dark.svg" />
+<img src="https://raw.githubusercontent.com/karthikrshet/karthikrshet/output/kolam.svg" width="720" alt="My year on GitHub drawn as a kolam, one unbroken line around every day" />
+</picture>
+</a>
+<br />
+<sub>My year as one unbroken line, redrawn daily by <a href="https://github.com/karthikrshet/gitkolam">gitkolam</a></sub>
+
 </div>
 
 ---
