@@ -1,0 +1,31 @@
+name: Kolam
+on:
+  schedule:
+    - cron: "17 3 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [.github/workflows/kolam.yml]
+
+permissions:
+  contents: write # to push the pictures to the "output" branch
+
+jobs:
+  draw:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: karthikrshet/gitkolam@8f5cfdbcfbb5f2255e5a83cb36bb014dc3010198 # main, 2026-12-23
+        with:
+          outputs: |
+            dist/kolam.svg?theme=light
+            dist/kolam-dark.svg?theme=dark
+      - name: Publish to the output branch
+        env:
+          TOKEN: ${{ github.token }}
+          REMOTE: ${{ github.server_url }}/${{ github.repository }}
+        run: |
+          cd dist
+          git init -q -b output
+          git add .
+          git -c user.name=github-actions[bot] -c user.email=41898282+github-actions[bot]@users.noreply.github.com commit -qm "Update kolam"
+          git -c credential.helper='!f() { echo username=x-access-token; echo "password=$TOKEN"; }; f' push -qf "$REMOTE" output
