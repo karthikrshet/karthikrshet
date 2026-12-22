@@ -363,11 +363,11 @@ An open-source emulator of **15 payment gateways** (Razorpay, PhonePe, Cashfree,
 
 <!-- CONTRIB_START -->
 <ul>
-  <li><b>Dec 21, 2026</b> &nbsp;Merged pull request #6 in <b>mcp-kavach</b> &nbsp;&middot;&nbsp; <a href='https://github.com/karthikrshet/mcp-kavach'>repo</a></li>
-  <li><b>Dec 21, 2026</b> &nbsp;Merged pull request #5 in <b>mcp-kavach</b> &nbsp;&middot;&nbsp; <a href='https://github.com/karthikrshet/mcp-kavach'>repo</a></li>
-  <li><b>Dec 21, 2026</b> &nbsp;Opened pull request #8 in <b>mcp-kavach</b> &nbsp;&middot;&nbsp; <a href='https://github.com/karthikrshet/mcp-kavach'>repo</a></li>
-  <li><b>Dec 21, 2026</b> &nbsp;Opened pull request #7 in <b>mcp-kavach</b> &nbsp;&middot;&nbsp; <a href='https://github.com/karthikrshet/mcp-kavach'>repo</a></li>
-  <li><b>Dec 21, 2026</b> &nbsp;Opened pull request #6 in <b>mcp-kavach</b> &nbsp;&middot;&nbsp; <a href='https://github.com/karthikrshet/mcp-kavach'>repo</a></li>
+  <li><b>Dec 22, 2026</b> &nbsp;Merged pull request #9 in <b>mcp-kavach</b> &nbsp;&middot;&nbsp; <a href='https://github.com/karthikrshet/mcp-kavach'>repo</a></li>
+  <li><b>Dec 22, 2026</b> &nbsp;Opened pull request #9 in <b>mcp-kavach</b> &nbsp;&middot;&nbsp; <a href='https://github.com/karthikrshet/mcp-kavach'>repo</a></li>
+  <li><b>Dec 22, 2026</b> &nbsp;Released v1.1.0 on <b>mcp-kavach</b> &nbsp;&middot;&nbsp; <a href='https://github.com/karthikrshet/mcp-kavach'>repo</a></li>
+  <li><b>Dec 21, 2026</b> &nbsp;Merged pull request #8 in <b>mcp-kavach</b> &nbsp;&middot;&nbsp; <a href='https://github.com/karthikrshet/mcp-kavach'>repo</a></li>
+  <li><b>Dec 21, 2026</b> &nbsp;Merged pull request #7 in <b>mcp-kavach</b> &nbsp;&middot;&nbsp; <a href='https://github.com/karthikrshet/mcp-kavach'>repo</a></li>
 </ul>
 <!-- CONTRIB_END -->
 
