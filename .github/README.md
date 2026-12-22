@@ -242,6 +242,7 @@ An open-source emulator of **15 payment gateways** (Razorpay, PhonePe, Cashfree,
 <!-- PROJECTS_START -->
 | Project | Description | Stack | ★ |
 | :-- | :-- | :-- | --: |
+| **[gitkolam ↗](https://github.com/karthikrshet/gitkolam)** | Turn your GitHub contributions into a kolam: one unbroken line woven around every day of your year. | JavaScript | 0 |
 | **[rickshaw-royale ↗](https://karthikrshet.github.io/rickshaw-royale/)** | Browser battle royale set around MG Road, Bengaluru. Three.js, no install, no game engine. | HTML | 1 |
 | **[mcp-kavach ↗](https://karthikshet.com/repos/mcp-kavach-mcp-security-scanner-prompt-injection-secrets)** | Security scanner for MCP servers, AI agent configs and skills. Finds leaked secrets, tool poisoning and hid… | Python | 1 |
 | **[awesome-indian-payments ↗](https://karthikshet.com/repos)** | Curated list for Indian payments developers: Razorpay, PhonePe, Cashfree, Paytm, PayU SDKs, UPI QR and deep… | — | 1 |
@@ -375,11 +376,11 @@ An open-source emulator of **15 payment gateways** (Razorpay, PhonePe, Cashfree,
 
 <!-- CONTRIB_START -->
 <ul>
+  <li><b>Dec 22, 2026</b> &nbsp;Merged pull request #3 in <b>gitkolam</b> &nbsp;&middot;&nbsp; <a href='https://github.com/karthikrshet/gitkolam'>repo</a></li>
+  <li><b>Dec 22, 2026</b> &nbsp;Merged pull request #3 in <b>karthikrshet</b> &nbsp;&middot;&nbsp; <a href='https://github.com/karthikrshet/karthikrshet'>repo</a></li>
+  <li><b>Dec 22, 2026</b> &nbsp;Opened pull request #3 in <b>karthikrshet</b> &nbsp;&middot;&nbsp; <a href='https://github.com/karthikrshet/karthikrshet'>repo</a></li>
+  <li><b>Dec 22, 2026</b> &nbsp;Opened pull request #3 in <b>gitkolam</b> &nbsp;&middot;&nbsp; <a href='https://github.com/karthikrshet/gitkolam'>repo</a></li>
   <li><b>Dec 22, 2026</b> &nbsp;Starred <b>rickshaw-royale</b> &nbsp;&middot;&nbsp; <a href='https://github.com/karthikrshet/rickshaw-royale'>repo</a></li>
-  <li><b>Dec 21, 2026</b> &nbsp;Pushed to <code>feat/live-scan</code> on <b>mcp-kavach</b> &nbsp;&middot;&nbsp; <a href='https://github.com/karthikrshet/mcp-kavach'>repo</a></li>
-  <li><b>Dec 21, 2026</b> &nbsp;Created branch in <b>mcp-kavach</b> &nbsp;&middot;&nbsp; <a href='https://github.com/karthikrshet/mcp-kavach'>repo</a></li>
-  <li><b>Dec 21, 2026</b> &nbsp;Pushed to <code>main</code> on <b>mcp-kavach</b> &nbsp;&middot;&nbsp; <a href='https://github.com/karthikrshet/mcp-kavach'>repo</a></li>
-  <li><b>Dec 21, 2026</b> &nbsp;Pushed to <code>main</code> on <b>awesome-mcp-security</b> &nbsp;&middot;&nbsp; <a href='https://github.com/karthikrshet/awesome-mcp-security'>repo</a></li>
 </ul>
 <!-- CONTRIB_END -->
 
