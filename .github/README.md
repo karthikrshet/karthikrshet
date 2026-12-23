@@ -242,46 +242,51 @@ An open-source emulator of **15 payment gateways** (Razorpay, PhonePe, Cashfree,
 <!-- PROJECTS_START -->
 | Project | Description | Stack | ★ |
 | :-- | :-- | :-- | --: |
-| **[dhaisau ↗](https://karthikrshet.github.io/dhaisau/)** | Did the machine hear the right amount of money? Spoken amounts in Hindi, Kannada and English, and a guard t… | Python | 1 |
+| **[private-fraud-list ↗](https://github.com/karthikrshet/private-fraud-list)** | — | TypeScript | 0 |
+| **[payout-seal ↗](https://github.com/karthikrshet/payout-seal)** | — | TypeScript | 0 |
+| **[passkey-payments ↗](https://github.com/karthikrshet/passkey-payments)** | — | TypeScript | 0 |
+| **[Career-Agents ↗](https://github.com/karthikrshet/Career-Agents)** | The Open-Source AI Career Operating System. 167 Specialized AI Agents across 19 Divisions, Voice Lab (27 La… | TypeScript | 72 |
+| **[Nexora-A-Multi-Utility-Web-Portal-with-Real-Time-Usage-Tracking-and-AI-Integration ↗](https://github.com/karthikrshet/Nexora-A-Multi-Utility-Web-Portal-with-Real-Time-Usage-Tracking-and-AI-Integration)** | Multi-utility productivity portal with real-time usage tracking & AI. | JavaScript | 4 |
+| **[url-shortener-telegram-bot ↗](https://github.com/karthikrshet/url-shortener-telegram-bot)** | Telegram URL Shortener Bot with click tracking and analytics. | Python | 3 |
+| **[worldmap-ai ↗](https://github.com/karthikrshet/worldmap-ai)** | WorldMap AI is an open-source geospatial + AI platform for exploring map projections, comparing real geogra… | TypeScript | 3 |
+| **[awesome-mcp-security ↗](https://karthikshet.com/repos)** | Curated list of MCP security tools: MCP scanners, agent skill scanners, MCP gateways, AI guardrails, prompt… | — | 1 |
+| **[awesome-indian-payments ↗](https://karthikshet.com/repos)** | Curated list for Indian payments developers: Razorpay, PhonePe, Cashfree, Paytm, PayU SDKs, UPI QR and deep… | — | 1 |
 | **[awesome-coding-agents ↗](https://karthikshet.com/repos)** | Curated list of open-source AI coding agents: Claude Code, Codex, Gemini CLI, OpenCode, Aider, OpenHands, S… | — | 1 |
+| **[awesome-claude-skills ↗](https://karthikshet.com/repos)** | Curated list of Claude skills, Claude Code plugins and SKILL.md agent skills for coding, design, writing, m… | — | 1 |
+| **[awesome-ai-agent-reliability ↗](https://karthikshet.com/repos)** | Curated list of AI agent reliability tools: durable execution, idempotent tool calls, LLM evals, agent benc… | — | 1 |
+| **[localpay ↗](https://github.com/karthikrshet/localpay)** | Test your Razorpay integration offline. A free, open-source local emulator of the Razorpay API with a test… | TypeScript | 4 |
+| **[wedding-invitation ↗](https://madeeha-ameenuddin.vercel.app)** | A premium, cinematic digital wedding invitation featuring elegant Islamic design, royal palace doors, golde… | TypeScript | 5 |
+| **[saarthi ↗](https://github.com/karthikrshet/saarthi#readme)** | The charioteer for your coding agents. 81 agents, 174 skills, 102 commands, 17 hooks, memory, a security sc… | JavaScript | 2 |
+| **[payment-gateway ↗](https://github.com/karthikrshet/payment-gateway)** | A full-stack, production-grade payment gateway simulation modeling Stripe & modern payment rails. Features… | JavaScript | 3 |
+| **[jobpilot-ai ↗](https://github.com/karthikrshet/jobpilot-ai)** | Personal AI job copilot discovering jobs, ranking match scores & generating applications. | TypeScript | 4 |
+| **[x-agent-kit ↗](https://github.com/karthikrshet/x-agent-kit#readme)** | X agents & X (Twitter) automation for builders: AI growth team with daily autopilot, 13 skills, 8 agents an… | JavaScript | 4 |
+| **[weblens-ai ↗](https://weblens-ai-two.vercel.app)** | An Agentic Website Intelligence & Exploration System | Python | 3 |
+| **[NeuroSymbolic-AI ↗](https://github.com/karthikrshet/NeuroSymbolic-AI)** | A hybrid neuro-symbolic multi-agent platform combining calibrated machine learning models, deterministic fo… | Python | 3 |
+| **[symbolic-neural-risk-platform ↗](https://github.com/karthikrshet/symbolic-neural-risk-platform)** | Enterprise-grade hybrid neuro-symbolic decision support system combining deep learning with deterministic s… | TypeScript | 4 |
+| **[dhaisau ↗](https://karthikrshet.github.io/dhaisau/)** | Did the machine hear the right amount of money? Spoken amounts in Hindi, Kannada and English, and a guard t… | Python | 1 |
 | **[muhurat ↗](https://karthikrshet.github.io/muhurat/)** | Is it a good time to deploy? Rahu Kaal, Friday evenings and freeze dates, checked before you ship. | JavaScript | 1 |
 | **[hornokplease ↗](https://karthikrshet.github.io/hornokplease/)** | Indian truck art banners for your README. Horn OK Please. | JavaScript | 1 |
 | **[gitkolam ↗](https://karthikrshet.github.io/gitkolam/)** | Turn your GitHub contributions into a kolam: one unbroken line woven around every day of your year. | JavaScript | 1 |
 | **[rickshaw-royale ↗](https://karthikrshet.github.io/rickshaw-royale/)** | Browser battle royale set around MG Road, Bengaluru. Three.js, no install, no game engine. | HTML | 1 |
 | **[mcp-kavach ↗](https://karthikshet.com/repos/mcp-kavach-mcp-security-scanner-prompt-injection-secrets)** | Security scanner for MCP servers, AI agent configs and skills. Finds leaked secrets, tool poisoning and hid… | Python | 1 |
-| **[awesome-indian-payments ↗](https://karthikshet.com/repos)** | Curated list for Indian payments developers: Razorpay, PhonePe, Cashfree, Paytm, PayU SDKs, UPI QR and deep… | — | 1 |
-| **[awesome-claude-skills ↗](https://karthikshet.com/repos)** | Curated list of Claude skills, Claude Code plugins and SKILL.md agent skills for coding, design, writing, m… | — | 1 |
-| **[awesome-ai-agent-reliability ↗](https://karthikshet.com/repos)** | Curated list of AI agent reliability tools: durable execution, idempotent tool calls, LLM evals, agent benc… | — | 1 |
-| **[awesome-mcp-security ↗](https://karthikshet.com/repos)** | Curated list of MCP security tools: MCP scanners, agent skill scanners, MCP gateways, AI guardrails, prompt… | — | 1 |
 | **[ekam ↗](https://github.com/karthikrshet/ekam)** | Ekam is a drop-in proxy for any MCP server that makes every side effect happen once per intent: a charge, a… | TypeScript | 1 |
-| **[x-agent-kit ↗](https://github.com/karthikrshet/x-agent-kit#readme)** | X agents & X (Twitter) automation for builders: AI growth team with daily autopilot, 13 skills, 8 agents an… | JavaScript | 4 |
 | **[ai-chatbot ↗](https://github.com/karthikrshet/ai-chatbot#-quick-start)** | Secure, self-hosted AI chatbot for any website. One <script> tag, answers only from your content or crawled… | JavaScript | 1 |
 | **[seed-skill ↗](https://karthikrshet.github.io/seed-skill/)** | 13 Claude skills to take a startup from idea to funded: competitor research, market sizing, financial model… | Python | 9 |
-| **[saarthi ↗](https://github.com/karthikrshet/saarthi#readme)** | The charioteer for your coding agents. 81 agents, 174 skills, 102 commands, 17 hooks, memory, a security sc… | JavaScript | 2 |
 | **[aegisheal ↗](https://github.com/karthikrshet/aegisheal)** | Agentic AI self-healing platform that monitors services, detects failures, finds the root cause with an AI… | JavaScript | 3 |
 | **[agent-reliability ↗](https://github.com/karthikrshet/agent-reliability)** | Open-source reliability engineering platform for tool-using AI agents. Run stateful evaluations, determinis… | Python | 3 |
 | **[InvarPay ↗](https://github.com/karthikrshet/InvarPay)** | AI-native payment orchestration & reconciliation platform modeled on high-concurrency payment gateway archi… | Python | 3 |
 | **[SandPay ↗](https://github.com/karthikrshet/SandPay)** | Every Indian payment gateway on localhost: Razorpay, PhonePe, Cashfree, PayU & Paytm emulator with UPI, all… | TypeScript | 2 |
-| **[Career-Agents ↗](https://github.com/karthikrshet/Career-Agents)** | The Open-Source AI Career Operating System. 167 Specialized AI Agents across 19 Divisions, Voice Lab (27 La… | TypeScript | 72 |
 | **[tokray ↗](https://github.com/karthikrshet/tokray#readme)** | 🩻 X-ray your AI coding agents. Find wasted tokens in Claude Code, Codex, Gemini CLI & OpenCode, fix prompt-… | JavaScript | 1 |
 | **[aiskills ↗](https://github.com/karthikrshet/aiskills)** | Reusable, tool-agnostic AI engineering skills, workflows, and evaluation playbooks for AI coding agents. | Python | 4 |
 | **[trailcut ↗](https://github.com/karthikrshet/trailcut)** | Plan the cheapest, tax-smart Regular → Direct mutual fund switch, lot by lot, from your CAS statement. AI a… | Python | 3 |
 | **[A-Hybrid-Symbolic-Neural-Framework-for-Interpretable-Decision-Support ↗](https://github.com/karthikrshet/A-Hybrid-Symbolic-Neural-Framework-for-Interpretable-Decision-Support)** | A multi-domain, multi-agent neuro-symbolic decision-support platform. Ask a question in plain language, the… | Python | 3 |
-| **[Robust-Learning ↗](https://github.com/karthikrshet/Robust-Learning)** | upervised machine learning algorithms rely critically on high-quality annotated data. In practical applicat… | TypeScript | 3 |
-| **[NeuroSymbolic-AI ↗](https://github.com/karthikrshet/NeuroSymbolic-AI)** | A hybrid neuro-symbolic multi-agent platform combining calibrated machine learning models, deterministic fo… | Python | 3 |
 | **[Errand-Agent ↗](https://github.com/karthikrshet/Errand-Agent)** | A chat agent that arranges home-service errands (plumber, electrician, AC servicing, cleaning) against a mo… | Python | 3 |
 | **[ClaudeMark ↗](https://github.com/karthikrshet/ClaudeMark)** | Open-source, local-first AI watermark & provenance forensics platform (C2PA, metadata, steganography). | Python | 10 |
-| **[localpay ↗](https://github.com/karthikrshet/localpay)** | Test your Razorpay integration offline. A free, open-source local emulator of the Razorpay API with a test… | TypeScript | 4 |
-| **[payment-gateway ↗](https://github.com/karthikrshet/payment-gateway)** | A full-stack, production-grade payment gateway simulation modeling Stripe & modern payment rails. Features… | JavaScript | 3 |
-| **[symbolic-neural-risk-platform ↗](https://github.com/karthikrshet/symbolic-neural-risk-platform)** | Enterprise-grade hybrid neuro-symbolic decision support system combining deep learning with deterministic s… | TypeScript | 4 |
 | **[Paylane-Support-Agent ↗](https://github.com/karthikrshet/Paylane-Support-Agent)** | A chat support agent for Paylane that handles refunds, verification, frozen cards and escalations per polic… | Python | 3 |
-| **[wedding-invitation ↗](https://madeeha-ameenuddin.vercel.app)** | A premium, cinematic digital wedding invitation featuring elegant Islamic design, royal palace doors, golde… | TypeScript | 5 |
 | **[Karthik-LeetCode-Solutions ↗](https://github.com/karthikrshet/Karthik-LeetCode-Solutions)** | Optimized Java solutions to LeetCode coding challenges with detailed problem explanations. | Java | 3 |
 | **[runbook-ai ↗](https://github.com/karthikrshet/runbook-ai)** | RunbookAI converts operational runbooks into evidence-gated agent workflows. Core idea: "The model proposes… | TypeScript | 3 |
-| **[worldmap-ai ↗](https://github.com/karthikrshet/worldmap-ai)** | WorldMap AI is an open-source geospatial + AI platform for exploring map projections, comparing real geogra… | TypeScript | 3 |
 | **[kestrel ↗](https://github.com/karthikrshet/kestrel)** | Open-source autonomous software engineering platform & multi-agent orchestrator. | TypeScript | 5 |
 | **[tracegraph-ai ↗](https://github.com/karthikrshet/tracegraph-ai)** | AI-powered trace graph analysis & telemetry diagnostics for LLM architectures. | Python | 3 |
-| **[weblens-ai ↗](https://weblens-ai-two.vercel.app)** | An Agentic Website Intelligence & Exploration System | Python | 3 |
 | **[NVIDIA-Agent-Doctor ↗](https://github.com/karthikrshet/NVIDIA-Agent-Doctor)** | NVIDIA AI environment diagnostics, security, compatibility, and benchmarking CLI. | Python | 3 |
 | **[gp-support-agent ↗](https://github.com/karthikrshet/gp-support-agent)** | Production-grade, deterministic RAG + agent architecture built with LangChain & LangGraph. | Python | 3 |
 | **[kaegis-ai ↗](https://github.com/karthikrshet/kaegis-ai)** | The Open Enterprise AI Operating System for Building, Deploying, Governing & Scaling Enterprise AI Applicat… | Python | 3 |
@@ -289,15 +294,12 @@ An open-source emulator of **15 payment gateways** (Razorpay, PhonePe, Cashfree,
 | **[GPU-Insight-AI ↗](https://github.com/karthikrshet/GPU-Insight-AI)** | Open-source Android GPU monitoring & AI diagnostics platform built with Kotlin & Gemini AI. | Kotlin | 3 |
 | **[LearnOS-ai ↗](https://github.com/karthikrshet/LearnOS-ai)** | AI-powered Learning OS generating personalized roadmaps, projects & AI workspaces. | TypeScript | 5 |
 | **[coderag ↗](https://github.com/karthikrshet/coderag)** | Production-ready RAG for codebases using AST parsing, hybrid search & LLMs. | Python | 4 |
-| **[jobpilot-ai ↗](https://github.com/karthikrshet/jobpilot-ai)** | Personal AI job copilot discovering jobs, ranking match scores & generating applications. | TypeScript | 4 |
 | **[CareerByte-AI ↗](https://github.com/karthikrshet/CareerByte-AI)** | Open-source AI Career Copilot for job discovery, ATS optimization & interview prep. | TypeScript | 4 |
 | **[adintel.ai ↗](https://github.com/karthikrshet/adintel.ai)** | AI-powered campaign intelligence platform for media buyers (Meta, Google, TikTok). | TypeScript | 7 |
-| **[url-shortener-telegram-bot ↗](https://github.com/karthikrshet/url-shortener-telegram-bot)** | Telegram URL Shortener Bot with click tracking and analytics. | Python | 3 |
 | **[forage-midas-JPMorgan ↗](https://github.com/karthikrshet/forage-midas-JPMorgan)** | JPMorgan Chase & Co. Advanced Software Engineering Simulation | Java | 3 |
 | **[backend-engineer-portfolio ↗](https://karthikrshet.github.io/backend-engineer-portfolio/)** | — | HTML | 3 |
 | **[portfolio ↗](https://karthikrshet.github.io/portfolio/)** | Karthik Rajesh Shet Portfolio | HTML | 4 |
 | **[student-result-management-system ↗](https://github.com/karthikrshet/student-result-management-system)** | Web-based result management platform for schools and colleges. | PHP | 6 |
-| **[Nexora-A-Multi-Utility-Web-Portal-with-Real-Time-Usage-Tracking-and-AI-Integration ↗](https://github.com/karthikrshet/Nexora-A-Multi-Utility-Web-Portal-with-Real-Time-Usage-Tracking-and-AI-Integration)** | Multi-utility productivity portal with real-time usage tracking & AI. | JavaScript | 4 |
 | **[ConvertX-All-in-One-Converter ↗](https://karthikrshet.github.io/ConvertX-All-in-One-Converter/)** | ConvertX is a modern, responsive unit & currency converter built with HTML, CSS, and JavaScript. It support… | CSS | 4 |
 | **[Play-With-Code ↗](https://karthikrshet.github.io/Play-With-Code/)** | Play-With-Code is a lightweight, browser-based coding platform designed to help users write, test, and inte… | HTML | 4 |
 | **[Weather ↗](https://karthikrshet.github.io/Weather/)** | online Weather Dashboard | JavaScript | 4 |
@@ -380,10 +382,10 @@ An open-source emulator of **15 payment gateways** (Razorpay, PhonePe, Cashfree,
 <!-- CONTRIB_START -->
 <ul>
   <li><b>Dec 22, 2026</b> &nbsp;Pushed to <code>main</code> on <b>dhaisau</b> &nbsp;&middot;&nbsp; <a href='https://github.com/karthikrshet/dhaisau'>repo</a></li>
-  <li><b>Dec 22, 2026</b> &nbsp;Pushed to <code>main</code> on <b>awesome-coding-agents</b> &nbsp;&middot;&nbsp; <a href='https://github.com/karthikrshet/awesome-coding-agents'>repo</a></li>
-  <li><b>Dec 22, 2026</b> &nbsp;Starred <b>dhaisau</b> &nbsp;&middot;&nbsp; <a href='https://github.com/karthikrshet/dhaisau'>repo</a></li>
-  <li><b>Dec 22, 2026</b> &nbsp;Released v0.1.0 on <b>dhaisau</b> &nbsp;&middot;&nbsp; <a href='https://github.com/karthikrshet/dhaisau'>repo</a></li>
-  <li><b>Dec 22, 2026</b> &nbsp;Commented on an issue in <b>awesome-coding-agents</b> &nbsp;&middot;&nbsp; <a href='https://github.com/karthikrshet/awesome-coding-agents'>repo</a></li>
+  <li><b>Dec 22, 2026</b> &nbsp;Created branch in <b>dhaisau</b> &nbsp;&middot;&nbsp; <a href='https://github.com/karthikrshet/dhaisau'>repo</a></li>
+  <li><b>Dec 22, 2026</b> &nbsp;Created branch in <b>muhurat</b> &nbsp;&middot;&nbsp; <a href='https://github.com/karthikrshet/muhurat'>repo</a></li>
+  <li><b>Dec 22, 2026</b> &nbsp;Pushed to <code>main</code> on <b>karthikrshet</b> &nbsp;&middot;&nbsp; <a href='https://github.com/karthikrshet/karthikrshet'>repo</a></li>
+  <li><b>Dec 22, 2026</b> &nbsp;Created branch in <b>hornokplease</b> &nbsp;&middot;&nbsp; <a href='https://github.com/karthikrshet/hornokplease'>repo</a></li>
 </ul>
 <!-- CONTRIB_END -->
 
