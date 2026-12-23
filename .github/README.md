@@ -242,12 +242,14 @@ An open-source emulator of **15 payment gateways** (Razorpay, PhonePe, Cashfree,
 <!-- PROJECTS_START -->
 | Project | Description | Stack | ★ |
 | :-- | :-- | :-- | --: |
+| **[dhaisau ↗](https://karthikrshet.github.io/dhaisau/)** | Did the machine hear the right amount of money? Spoken amounts in Hindi, Kannada and English, and a guard t… | Python | 1 |
+| **[awesome-coding-agents ↗](https://karthikshet.com/repos)** | Curated list of open-source AI coding agents: Claude Code, Codex, Gemini CLI, OpenCode, Aider, OpenHands, S… | — | 1 |
+| **[muhurat ↗](https://karthikrshet.github.io/muhurat/)** | Is it a good time to deploy? Rahu Kaal, Friday evenings and freeze dates, checked before you ship. | JavaScript | 1 |
 | **[hornokplease ↗](https://karthikrshet.github.io/hornokplease/)** | Indian truck art banners for your README. Horn OK Please. | JavaScript | 1 |
 | **[gitkolam ↗](https://karthikrshet.github.io/gitkolam/)** | Turn your GitHub contributions into a kolam: one unbroken line woven around every day of your year. | JavaScript | 1 |
 | **[rickshaw-royale ↗](https://karthikrshet.github.io/rickshaw-royale/)** | Browser battle royale set around MG Road, Bengaluru. Three.js, no install, no game engine. | HTML | 1 |
 | **[mcp-kavach ↗](https://karthikshet.com/repos/mcp-kavach-mcp-security-scanner-prompt-injection-secrets)** | Security scanner for MCP servers, AI agent configs and skills. Finds leaked secrets, tool poisoning and hid… | Python | 1 |
 | **[awesome-indian-payments ↗](https://karthikshet.com/repos)** | Curated list for Indian payments developers: Razorpay, PhonePe, Cashfree, Paytm, PayU SDKs, UPI QR and deep… | — | 1 |
-| **[awesome-coding-agents ↗](https://karthikshet.com/repos)** | Curated list of open-source AI coding agents: Claude Code, Codex, Gemini CLI, OpenCode, Aider, OpenHands, S… | — | 1 |
 | **[awesome-claude-skills ↗](https://karthikshet.com/repos)** | Curated list of Claude skills, Claude Code plugins and SKILL.md agent skills for coding, design, writing, m… | — | 1 |
 | **[awesome-ai-agent-reliability ↗](https://karthikshet.com/repos)** | Curated list of AI agent reliability tools: durable execution, idempotent tool calls, LLM evals, agent benc… | — | 1 |
 | **[awesome-mcp-security ↗](https://karthikshet.com/repos)** | Curated list of MCP security tools: MCP scanners, agent skill scanners, MCP gateways, AI guardrails, prompt… | — | 1 |
@@ -377,11 +379,11 @@ An open-source emulator of **15 payment gateways** (Razorpay, PhonePe, Cashfree,
 
 <!-- CONTRIB_START -->
 <ul>
-  <li><b>Dec 22, 2026</b> &nbsp;Merged pull request #4 in <b>karthikrshet</b> &nbsp;&middot;&nbsp; <a href='https://github.com/karthikrshet/karthikrshet'>repo</a></li>
-  <li><b>Dec 22, 2026</b> &nbsp;Released v1.0.0 on <b>hornokplease</b> &nbsp;&middot;&nbsp; <a href='https://github.com/karthikrshet/hornokplease'>repo</a></li>
-  <li><b>Dec 22, 2026</b> &nbsp;Opened pull request #4 in <b>karthikrshet</b> &nbsp;&middot;&nbsp; <a href='https://github.com/karthikrshet/karthikrshet'>repo</a></li>
-  <li><b>Dec 22, 2026</b> &nbsp;Released v1.0.0 on <b>gitkolam</b> &nbsp;&middot;&nbsp; <a href='https://github.com/karthikrshet/gitkolam'>repo</a></li>
-  <li><b>Dec 22, 2026</b> &nbsp;Merged pull request #4 in <b>gitkolam</b> &nbsp;&middot;&nbsp; <a href='https://github.com/karthikrshet/gitkolam'>repo</a></li>
+  <li><b>Dec 22, 2026</b> &nbsp;Pushed to <code>main</code> on <b>dhaisau</b> &nbsp;&middot;&nbsp; <a href='https://github.com/karthikrshet/dhaisau'>repo</a></li>
+  <li><b>Dec 22, 2026</b> &nbsp;Pushed to <code>main</code> on <b>awesome-coding-agents</b> &nbsp;&middot;&nbsp; <a href='https://github.com/karthikrshet/awesome-coding-agents'>repo</a></li>
+  <li><b>Dec 22, 2026</b> &nbsp;Starred <b>dhaisau</b> &nbsp;&middot;&nbsp; <a href='https://github.com/karthikrshet/dhaisau'>repo</a></li>
+  <li><b>Dec 22, 2026</b> &nbsp;Released v0.1.0 on <b>dhaisau</b> &nbsp;&middot;&nbsp; <a href='https://github.com/karthikrshet/dhaisau'>repo</a></li>
+  <li><b>Dec 22, 2026</b> &nbsp;Commented on an issue in <b>awesome-coding-agents</b> &nbsp;&middot;&nbsp; <a href='https://github.com/karthikrshet/awesome-coding-agents'>repo</a></li>
 </ul>
 <!-- CONTRIB_END -->
 
