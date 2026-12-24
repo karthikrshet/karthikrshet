@@ -242,10 +242,10 @@ An open-source emulator of **15 payment gateways** (Razorpay, PhonePe, Cashfree,
 <!-- PROJECTS_START -->
 | Project | Description | Stack | ★ |
 | :-- | :-- | :-- | --: |
-| **[private-fraud-list ↗](https://github.com/karthikrshet/private-fraud-list)** | — | TypeScript | 0 |
-| **[payout-seal ↗](https://github.com/karthikrshet/payout-seal)** | — | TypeScript | 0 |
-| **[passkey-payments ↗](https://github.com/karthikrshet/passkey-payments)** | — | TypeScript | 0 |
-| **[Career-Agents ↗](https://github.com/karthikrshet/Career-Agents)** | The Open-Source AI Career Operating System. 167 Specialized AI Agents across 19 Divisions, Voice Lab (27 La… | TypeScript | 72 |
+| **[Career-Agents ↗](https://github.com/karthikrshet/Career-Agents)** | The Open-Source AI Career Operating System. 167 Specialized AI Agents across 19 Divisions, Voice Lab (27 La… | JavaScript | 72 |
+| **[private-fraud-list ↗](https://github.com/karthikrshet/private-fraud-list)** | Share fraud accounts between companies without revealing who you are checking. Threshold OPRF private lookups. | TypeScript | 0 |
+| **[payout-seal ↗](https://github.com/karthikrshet/payout-seal)** | Tamper-evident seal for bank payout files. Catches any change between approval and upload. CSV, ISO 20022,… | TypeScript | 0 |
+| **[passkey-payments ↗](https://github.com/karthikrshet/passkey-payments)** | Approve payments with a passkey bound to the exact amount and payee. Replay protection and signed receipts. | TypeScript | 0 |
 | **[Nexora-A-Multi-Utility-Web-Portal-with-Real-Time-Usage-Tracking-and-AI-Integration ↗](https://github.com/karthikrshet/Nexora-A-Multi-Utility-Web-Portal-with-Real-Time-Usage-Tracking-and-AI-Integration)** | Multi-utility productivity portal with real-time usage tracking & AI. | JavaScript | 4 |
 | **[url-shortener-telegram-bot ↗](https://github.com/karthikrshet/url-shortener-telegram-bot)** | Telegram URL Shortener Bot with click tracking and analytics. | Python | 3 |
 | **[worldmap-ai ↗](https://github.com/karthikrshet/worldmap-ai)** | WorldMap AI is an open-source geospatial + AI platform for exploring map projections, comparing real geogra… | TypeScript | 3 |
@@ -271,7 +271,7 @@ An open-source emulator of **15 payment gateways** (Razorpay, PhonePe, Cashfree,
 | **[mcp-kavach ↗](https://karthikshet.com/repos/mcp-kavach-mcp-security-scanner-prompt-injection-secrets)** | Security scanner for MCP servers, AI agent configs and skills. Finds leaked secrets, tool poisoning and hid… | Python | 1 |
 | **[ekam ↗](https://github.com/karthikrshet/ekam)** | Ekam is a drop-in proxy for any MCP server that makes every side effect happen once per intent: a charge, a… | TypeScript | 1 |
 | **[ai-chatbot ↗](https://github.com/karthikrshet/ai-chatbot#-quick-start)** | Secure, self-hosted AI chatbot for any website. One <script> tag, answers only from your content or crawled… | JavaScript | 1 |
-| **[seed-skill ↗](https://karthikrshet.github.io/seed-skill/)** | 13 Claude skills to take a startup from idea to funded: competitor research, market sizing, financial model… | Python | 9 |
+| **[seed-skill ↗](https://karthikrshet.github.io/seed-skill/)** | 13 Claude skills to take a startup from idea to funded: competitor research, market sizing, financial model… | Python | 10 |
 | **[aegisheal ↗](https://github.com/karthikrshet/aegisheal)** | Agentic AI self-healing platform that monitors services, detects failures, finds the root cause with an AI… | JavaScript | 3 |
 | **[agent-reliability ↗](https://github.com/karthikrshet/agent-reliability)** | Open-source reliability engineering platform for tool-using AI agents. Run stateful evaluations, determinis… | Python | 3 |
 | **[InvarPay ↗](https://github.com/karthikrshet/InvarPay)** | AI-native payment orchestration & reconciliation platform modeled on high-concurrency payment gateway archi… | Python | 3 |
@@ -381,11 +381,11 @@ An open-source emulator of **15 payment gateways** (Razorpay, PhonePe, Cashfree,
 
 <!-- CONTRIB_START -->
 <ul>
-  <li><b>Dec 22, 2026</b> &nbsp;Pushed to <code>main</code> on <b>dhaisau</b> &nbsp;&middot;&nbsp; <a href='https://github.com/karthikrshet/dhaisau'>repo</a></li>
-  <li><b>Dec 22, 2026</b> &nbsp;Created branch in <b>dhaisau</b> &nbsp;&middot;&nbsp; <a href='https://github.com/karthikrshet/dhaisau'>repo</a></li>
-  <li><b>Dec 22, 2026</b> &nbsp;Created branch in <b>muhurat</b> &nbsp;&middot;&nbsp; <a href='https://github.com/karthikrshet/muhurat'>repo</a></li>
-  <li><b>Dec 22, 2026</b> &nbsp;Pushed to <code>main</code> on <b>karthikrshet</b> &nbsp;&middot;&nbsp; <a href='https://github.com/karthikrshet/karthikrshet'>repo</a></li>
-  <li><b>Dec 22, 2026</b> &nbsp;Created branch in <b>hornokplease</b> &nbsp;&middot;&nbsp; <a href='https://github.com/karthikrshet/hornokplease'>repo</a></li>
+  <li><b>Dec 23, 2026</b> &nbsp;Pushed to <code>production-hardening</code> on <b>Career-Agents</b> &nbsp;&middot;&nbsp; <a href='https://github.com/karthikrshet/Career-Agents'>repo</a></li>
+  <li><b>Dec 24, 2026</b> &nbsp;Closed pull request #74 in <b>Career-Agents</b> &nbsp;&middot;&nbsp; <a href='https://github.com/karthikrshet/Career-Agents'>repo</a></li>
+  <li><b>Dec 24, 2026</b> &nbsp;Closed pull request #73 in <b>Career-Agents</b> &nbsp;&middot;&nbsp; <a href='https://github.com/karthikrshet/Career-Agents'>repo</a></li>
+  <li><b>Dec 24, 2026</b> &nbsp;Closed pull request #72 in <b>Career-Agents</b> &nbsp;&middot;&nbsp; <a href='https://github.com/karthikrshet/Career-Agents'>repo</a></li>
+  <li><b>Dec 24, 2026</b> &nbsp;Closed pull request #71 in <b>Career-Agents</b> &nbsp;&middot;&nbsp; <a href='https://github.com/karthikrshet/Career-Agents'>repo</a></li>
 </ul>
 <!-- CONTRIB_END -->
 
