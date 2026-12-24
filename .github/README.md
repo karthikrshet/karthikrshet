@@ -242,13 +242,15 @@ An open-source emulator of **15 payment gateways** (Razorpay, PhonePe, Cashfree,
 <!-- PROJECTS_START -->
 | Project | Description | Stack | ★ |
 | :-- | :-- | :-- | --: |
+| **[agent-reliability ↗](https://github.com/karthikrshet/agent-reliability)** | Open-source reliability engineering platform for tool-using AI agents. Run stateful evaluations, determinis… | Python | 3 |
+| **[worldmap-ai ↗](https://karthikrshet.github.io/worldmap-ai/)** | WorldMap AI is an open-source geospatial + AI platform for exploring map projections, comparing real geogra… | TypeScript | 3 |
+| **[coderag ↗](https://github.com/karthikrshet/coderag)** | Production-ready RAG for codebases using AST parsing, hybrid search & LLMs. | Python | 4 |
 | **[Career-Agents ↗](https://github.com/karthikrshet/Career-Agents)** | The Open-Source AI Career Operating System. 167 Specialized AI Agents across 19 Divisions, Voice Lab (27 La… | JavaScript | 72 |
 | **[private-fraud-list ↗](https://github.com/karthikrshet/private-fraud-list)** | Share fraud accounts between companies without revealing who you are checking. Threshold OPRF private lookups. | TypeScript | 0 |
 | **[payout-seal ↗](https://github.com/karthikrshet/payout-seal)** | Tamper-evident seal for bank payout files. Catches any change between approval and upload. CSV, ISO 20022,… | TypeScript | 0 |
 | **[passkey-payments ↗](https://github.com/karthikrshet/passkey-payments)** | Approve payments with a passkey bound to the exact amount and payee. Replay protection and signed receipts. | TypeScript | 0 |
 | **[Nexora-A-Multi-Utility-Web-Portal-with-Real-Time-Usage-Tracking-and-AI-Integration ↗](https://github.com/karthikrshet/Nexora-A-Multi-Utility-Web-Portal-with-Real-Time-Usage-Tracking-and-AI-Integration)** | Multi-utility productivity portal with real-time usage tracking & AI. | JavaScript | 4 |
 | **[url-shortener-telegram-bot ↗](https://github.com/karthikrshet/url-shortener-telegram-bot)** | Telegram URL Shortener Bot with click tracking and analytics. | Python | 3 |
-| **[worldmap-ai ↗](https://github.com/karthikrshet/worldmap-ai)** | WorldMap AI is an open-source geospatial + AI platform for exploring map projections, comparing real geogra… | TypeScript | 3 |
 | **[awesome-mcp-security ↗](https://karthikshet.com/repos)** | Curated list of MCP security tools: MCP scanners, agent skill scanners, MCP gateways, AI guardrails, prompt… | — | 1 |
 | **[awesome-indian-payments ↗](https://karthikshet.com/repos)** | Curated list for Indian payments developers: Razorpay, PhonePe, Cashfree, Paytm, PayU SDKs, UPI QR and deep… | — | 1 |
 | **[awesome-coding-agents ↗](https://karthikshet.com/repos)** | Curated list of open-source AI coding agents: Claude Code, Codex, Gemini CLI, OpenCode, Aider, OpenHands, S… | — | 1 |
@@ -273,7 +275,6 @@ An open-source emulator of **15 payment gateways** (Razorpay, PhonePe, Cashfree,
 | **[ai-chatbot ↗](https://github.com/karthikrshet/ai-chatbot#-quick-start)** | Secure, self-hosted AI chatbot for any website. One <script> tag, answers only from your content or crawled… | JavaScript | 1 |
 | **[seed-skill ↗](https://karthikrshet.github.io/seed-skill/)** | 13 Claude skills to take a startup from idea to funded: competitor research, market sizing, financial model… | Python | 10 |
 | **[aegisheal ↗](https://github.com/karthikrshet/aegisheal)** | Agentic AI self-healing platform that monitors services, detects failures, finds the root cause with an AI… | JavaScript | 3 |
-| **[agent-reliability ↗](https://github.com/karthikrshet/agent-reliability)** | Open-source reliability engineering platform for tool-using AI agents. Run stateful evaluations, determinis… | Python | 3 |
 | **[InvarPay ↗](https://github.com/karthikrshet/InvarPay)** | AI-native payment orchestration & reconciliation platform modeled on high-concurrency payment gateway archi… | Python | 3 |
 | **[SandPay ↗](https://github.com/karthikrshet/SandPay)** | Every Indian payment gateway on localhost: Razorpay, PhonePe, Cashfree, PayU & Paytm emulator with UPI, all… | TypeScript | 2 |
 | **[tokray ↗](https://github.com/karthikrshet/tokray#readme)** | 🩻 X-ray your AI coding agents. Find wasted tokens in Claude Code, Codex, Gemini CLI & OpenCode, fix prompt-… | JavaScript | 1 |
@@ -293,7 +294,6 @@ An open-source emulator of **15 payment gateways** (Razorpay, PhonePe, Cashfree,
 | **[open-ai-portfolio ↗](https://github.com/karthikrshet/open-ai-portfolio)** | Open-source AI Engineer portfolio template with project case studies & terminal UI. | TypeScript | 3 |
 | **[GPU-Insight-AI ↗](https://github.com/karthikrshet/GPU-Insight-AI)** | Open-source Android GPU monitoring & AI diagnostics platform built with Kotlin & Gemini AI. | Kotlin | 3 |
 | **[LearnOS-ai ↗](https://github.com/karthikrshet/LearnOS-ai)** | AI-powered Learning OS generating personalized roadmaps, projects & AI workspaces. | TypeScript | 5 |
-| **[coderag ↗](https://github.com/karthikrshet/coderag)** | Production-ready RAG for codebases using AST parsing, hybrid search & LLMs. | Python | 4 |
 | **[CareerByte-AI ↗](https://github.com/karthikrshet/CareerByte-AI)** | Open-source AI Career Copilot for job discovery, ATS optimization & interview prep. | TypeScript | 4 |
 | **[adintel.ai ↗](https://github.com/karthikrshet/adintel.ai)** | AI-powered campaign intelligence platform for media buyers (Meta, Google, TikTok). | TypeScript | 7 |
 | **[forage-midas-JPMorgan ↗](https://github.com/karthikrshet/forage-midas-JPMorgan)** | JPMorgan Chase & Co. Advanced Software Engineering Simulation | Java | 3 |
@@ -381,11 +381,11 @@ An open-source emulator of **15 payment gateways** (Razorpay, PhonePe, Cashfree,
 
 <!-- CONTRIB_START -->
 <ul>
-  <li><b>Dec 23, 2026</b> &nbsp;Pushed to <code>production-hardening</code> on <b>Career-Agents</b> &nbsp;&middot;&nbsp; <a href='https://github.com/karthikrshet/Career-Agents'>repo</a></li>
-  <li><b>Dec 24, 2026</b> &nbsp;Closed pull request #74 in <b>Career-Agents</b> &nbsp;&middot;&nbsp; <a href='https://github.com/karthikrshet/Career-Agents'>repo</a></li>
-  <li><b>Dec 24, 2026</b> &nbsp;Closed pull request #73 in <b>Career-Agents</b> &nbsp;&middot;&nbsp; <a href='https://github.com/karthikrshet/Career-Agents'>repo</a></li>
-  <li><b>Dec 24, 2026</b> &nbsp;Closed pull request #72 in <b>Career-Agents</b> &nbsp;&middot;&nbsp; <a href='https://github.com/karthikrshet/Career-Agents'>repo</a></li>
-  <li><b>Dec 24, 2026</b> &nbsp;Closed pull request #71 in <b>Career-Agents</b> &nbsp;&middot;&nbsp; <a href='https://github.com/karthikrshet/Career-Agents'>repo</a></li>
+  <li><b>Dec 23, 2026</b> &nbsp;Pushed to <code>main</code> on <b>worldmap-ai</b> &nbsp;&middot;&nbsp; <a href='https://github.com/karthikrshet/worldmap-ai'>repo</a></li>
+  <li><b>Dec 23, 2026</b> &nbsp;Pushed to <code>main</code> on <b>awesome-coding-agents</b> &nbsp;&middot;&nbsp; <a href='https://github.com/karthikrshet/awesome-coding-agents'>repo</a></li>
+  <li><b>Dec 23, 2026</b> &nbsp;Created branch in <b>private-fraud-list</b> &nbsp;&middot;&nbsp; <a href='https://github.com/karthikrshet/private-fraud-list'>repo</a></li>
+  <li><b>Dec 24, 2026</b> &nbsp;Merged pull request #6 in <b>agent-reliability</b> &nbsp;&middot;&nbsp; <a href='https://github.com/karthikrshet/agent-reliability'>repo</a></li>
+  <li><b>Dec 23, 2026</b> &nbsp;Pushed to <code>main</code> on <b>saarthi</b> &nbsp;&middot;&nbsp; <a href='https://github.com/karthikrshet/saarthi'>repo</a></li>
 </ul>
 <!-- CONTRIB_END -->
 
