@@ -242,11 +242,12 @@ An open-source emulator of **15 payment gateways** (Razorpay, PhonePe, Cashfree,
 <!-- PROJECTS_START -->
 | Project | Description | Stack | ★ |
 | :-- | :-- | :-- | --: |
-| **[InvarPay ↗](https://github.com/karthikrshet/InvarPay)** | AI-native payment orchestration & reconciliation platform modeled on high-concurrency payment gateway archi… | Python | 3 |
-| **[agent-reliability ↗](https://github.com/karthikrshet/agent-reliability)** | Open-source reliability engineering platform for tool-using AI agents. Run stateful evaluations, determinis… | Python | 3 |
+| **[adintel.ai ↗](https://github.com/karthikrshet/adintel.ai)** | AI-powered campaign intelligence platform for media buyers (Meta, Google, TikTok). | TypeScript | 7 |
+| **[Career-Agents ↗](https://github.com/karthikrshet/Career-Agents)** | The Open-Source AI Career Operating System. 167 Specialized AI Agents across 19 Divisions, Voice Lab (27 La… | JavaScript | 72 |
+| **[InvarPay ↗](https://karthikrshet.github.io/InvarPay/)** | AI-native payment orchestration & reconciliation platform modeled on high-concurrency payment gateway archi… | Python | 3 |
+| **[agent-reliability ↗](https://karthikrshet.github.io/agent-reliability/)** | Open-source reliability engineering platform for tool-using AI agents. Run stateful evaluations, determinis… | Python | 3 |
 | **[worldmap-ai ↗](https://karthikrshet.github.io/worldmap-ai/)** | WorldMap AI is an open-source geospatial + AI platform for exploring map projections, comparing real geogra… | TypeScript | 3 |
 | **[coderag ↗](https://github.com/karthikrshet/coderag)** | Production-ready RAG for codebases using AST parsing, hybrid search & LLMs. | Python | 4 |
-| **[Career-Agents ↗](https://github.com/karthikrshet/Career-Agents)** | The Open-Source AI Career Operating System. 167 Specialized AI Agents across 19 Divisions, Voice Lab (27 La… | JavaScript | 72 |
 | **[private-fraud-list ↗](https://github.com/karthikrshet/private-fraud-list)** | Share fraud accounts between companies without revealing who you are checking. Threshold OPRF private lookups. | TypeScript | 0 |
 | **[payout-seal ↗](https://github.com/karthikrshet/payout-seal)** | Tamper-evident seal for bank payout files. Catches any change between approval and upload. CSV, ISO 20022,… | TypeScript | 0 |
 | **[passkey-payments ↗](https://github.com/karthikrshet/passkey-payments)** | Approve payments with a passkey bound to the exact amount and payee. Replay protection and signed receipts. | TypeScript | 0 |
@@ -295,7 +296,6 @@ An open-source emulator of **15 payment gateways** (Razorpay, PhonePe, Cashfree,
 | **[GPU-Insight-AI ↗](https://github.com/karthikrshet/GPU-Insight-AI)** | Open-source Android GPU monitoring & AI diagnostics platform built with Kotlin & Gemini AI. | Kotlin | 3 |
 | **[LearnOS-ai ↗](https://github.com/karthikrshet/LearnOS-ai)** | AI-powered Learning OS generating personalized roadmaps, projects & AI workspaces. | TypeScript | 5 |
 | **[CareerByte-AI ↗](https://github.com/karthikrshet/CareerByte-AI)** | Open-source AI Career Copilot for job discovery, ATS optimization & interview prep. | TypeScript | 4 |
-| **[adintel.ai ↗](https://github.com/karthikrshet/adintel.ai)** | AI-powered campaign intelligence platform for media buyers (Meta, Google, TikTok). | TypeScript | 7 |
 | **[forage-midas-JPMorgan ↗](https://github.com/karthikrshet/forage-midas-JPMorgan)** | JPMorgan Chase & Co. Advanced Software Engineering Simulation | Java | 3 |
 | **[backend-engineer-portfolio ↗](https://karthikrshet.github.io/backend-engineer-portfolio/)** | — | HTML | 3 |
 | **[portfolio ↗](https://karthikrshet.github.io/portfolio/)** | Karthik Rajesh Shet Portfolio | HTML | 4 |
@@ -381,11 +381,11 @@ An open-source emulator of **15 payment gateways** (Razorpay, PhonePe, Cashfree,
 
 <!-- CONTRIB_START -->
 <ul>
-  <li><b>Dec 24, 2026</b> &nbsp;Created branch in <b>coderag</b> &nbsp;&middot;&nbsp; <a href='https://github.com/karthikrshet/coderag'>repo</a></li>
-  <li><b>Dec 24, 2026</b> &nbsp;Merged pull request #3 in <b>InvarPay</b> &nbsp;&middot;&nbsp; <a href='https://github.com/karthikrshet/InvarPay'>repo</a></li>
+  <li><b>Dec 25, 2026</b> &nbsp;Merged pull request #85 in <b>Career-Agents</b> &nbsp;&middot;&nbsp; <a href='https://github.com/karthikrshet/Career-Agents'>repo</a></li>
+  <li><b>Dec 25, 2026</b> &nbsp;Merged pull request #1 in <b>adintel.ai</b> &nbsp;&middot;&nbsp; <a href='https://github.com/karthikrshet/adintel.ai'>repo</a></li>
+  <li><b>Dec 25, 2026</b> &nbsp;Opened pull request #1 in <b>adintel.ai</b> &nbsp;&middot;&nbsp; <a href='https://github.com/karthikrshet/adintel.ai'>repo</a></li>
+  <li><b>Dec 25, 2026</b> &nbsp;Opened pull request #85 in <b>Career-Agents</b> &nbsp;&middot;&nbsp; <a href='https://github.com/karthikrshet/Career-Agents'>repo</a></li>
   <li><b>Dec 24, 2026</b> &nbsp;Pushed to <code>main</code> on <b>Career-Agents</b> &nbsp;&middot;&nbsp; <a href='https://github.com/karthikrshet/Career-Agents'>repo</a></li>
-  <li><b>Dec 23, 2026</b> &nbsp;Pushed to <code>improve/behavioral-observable-results</code> on <b>Career-Agents</b> &nbsp;&middot;&nbsp; <a href='https://github.com/karthikrshet/Career-Agents'>repo</a></li>
-  <li><b>Dec 24, 2026</b> &nbsp;Opened pull request #3 in <b>InvarPay</b> &nbsp;&middot;&nbsp; <a href='https://github.com/karthikrshet/InvarPay'>repo</a></li>
 </ul>
 <!-- CONTRIB_END -->
 
