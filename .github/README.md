@@ -242,6 +242,7 @@ An open-source emulator of **15 payment gateways** (Razorpay, PhonePe, Cashfree,
 <!-- PROJECTS_START -->
 | Project | Description | Stack | ★ |
 | :-- | :-- | :-- | --: |
+| **[InvarPay ↗](https://github.com/karthikrshet/InvarPay)** | AI-native payment orchestration & reconciliation platform modeled on high-concurrency payment gateway archi… | Python | 3 |
 | **[agent-reliability ↗](https://github.com/karthikrshet/agent-reliability)** | Open-source reliability engineering platform for tool-using AI agents. Run stateful evaluations, determinis… | Python | 3 |
 | **[worldmap-ai ↗](https://karthikrshet.github.io/worldmap-ai/)** | WorldMap AI is an open-source geospatial + AI platform for exploring map projections, comparing real geogra… | TypeScript | 3 |
 | **[coderag ↗](https://github.com/karthikrshet/coderag)** | Production-ready RAG for codebases using AST parsing, hybrid search & LLMs. | Python | 4 |
@@ -275,7 +276,6 @@ An open-source emulator of **15 payment gateways** (Razorpay, PhonePe, Cashfree,
 | **[ai-chatbot ↗](https://github.com/karthikrshet/ai-chatbot#-quick-start)** | Secure, self-hosted AI chatbot for any website. One <script> tag, answers only from your content or crawled… | JavaScript | 1 |
 | **[seed-skill ↗](https://karthikrshet.github.io/seed-skill/)** | 13 Claude skills to take a startup from idea to funded: competitor research, market sizing, financial model… | Python | 10 |
 | **[aegisheal ↗](https://github.com/karthikrshet/aegisheal)** | Agentic AI self-healing platform that monitors services, detects failures, finds the root cause with an AI… | JavaScript | 3 |
-| **[InvarPay ↗](https://github.com/karthikrshet/InvarPay)** | AI-native payment orchestration & reconciliation platform modeled on high-concurrency payment gateway archi… | Python | 3 |
 | **[SandPay ↗](https://github.com/karthikrshet/SandPay)** | Every Indian payment gateway on localhost: Razorpay, PhonePe, Cashfree, PayU & Paytm emulator with UPI, all… | TypeScript | 2 |
 | **[tokray ↗](https://github.com/karthikrshet/tokray#readme)** | 🩻 X-ray your AI coding agents. Find wasted tokens in Claude Code, Codex, Gemini CLI & OpenCode, fix prompt-… | JavaScript | 1 |
 | **[aiskills ↗](https://github.com/karthikrshet/aiskills)** | Reusable, tool-agnostic AI engineering skills, workflows, and evaluation playbooks for AI coding agents. | Python | 4 |
@@ -381,11 +381,11 @@ An open-source emulator of **15 payment gateways** (Razorpay, PhonePe, Cashfree,
 
 <!-- CONTRIB_START -->
 <ul>
-  <li><b>Dec 23, 2026</b> &nbsp;Pushed to <code>main</code> on <b>worldmap-ai</b> &nbsp;&middot;&nbsp; <a href='https://github.com/karthikrshet/worldmap-ai'>repo</a></li>
-  <li><b>Dec 23, 2026</b> &nbsp;Pushed to <code>main</code> on <b>awesome-coding-agents</b> &nbsp;&middot;&nbsp; <a href='https://github.com/karthikrshet/awesome-coding-agents'>repo</a></li>
-  <li><b>Dec 23, 2026</b> &nbsp;Created branch in <b>private-fraud-list</b> &nbsp;&middot;&nbsp; <a href='https://github.com/karthikrshet/private-fraud-list'>repo</a></li>
-  <li><b>Dec 24, 2026</b> &nbsp;Merged pull request #6 in <b>agent-reliability</b> &nbsp;&middot;&nbsp; <a href='https://github.com/karthikrshet/agent-reliability'>repo</a></li>
-  <li><b>Dec 23, 2026</b> &nbsp;Pushed to <code>main</code> on <b>saarthi</b> &nbsp;&middot;&nbsp; <a href='https://github.com/karthikrshet/saarthi'>repo</a></li>
+  <li><b>Dec 24, 2026</b> &nbsp;Created branch in <b>coderag</b> &nbsp;&middot;&nbsp; <a href='https://github.com/karthikrshet/coderag'>repo</a></li>
+  <li><b>Dec 24, 2026</b> &nbsp;Merged pull request #3 in <b>InvarPay</b> &nbsp;&middot;&nbsp; <a href='https://github.com/karthikrshet/InvarPay'>repo</a></li>
+  <li><b>Dec 24, 2026</b> &nbsp;Pushed to <code>main</code> on <b>Career-Agents</b> &nbsp;&middot;&nbsp; <a href='https://github.com/karthikrshet/Career-Agents'>repo</a></li>
+  <li><b>Dec 23, 2026</b> &nbsp;Pushed to <code>improve/behavioral-observable-results</code> on <b>Career-Agents</b> &nbsp;&middot;&nbsp; <a href='https://github.com/karthikrshet/Career-Agents'>repo</a></li>
+  <li><b>Dec 24, 2026</b> &nbsp;Opened pull request #3 in <b>InvarPay</b> &nbsp;&middot;&nbsp; <a href='https://github.com/karthikrshet/InvarPay'>repo</a></li>
 </ul>
 <!-- CONTRIB_END -->
 
