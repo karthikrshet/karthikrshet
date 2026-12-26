@@ -242,16 +242,17 @@ An open-source emulator of **15 payment gateways** (Razorpay, PhonePe, Cashfree,
 <!-- PROJECTS_START -->
 | Project | Description | Stack | ★ |
 | :-- | :-- | :-- | --: |
-| **[runbook-ai ↗](https://github.com/karthikrshet/runbook-ai)** | RunbookAI converts operational runbooks into evidence-gated agent workflows. Core idea: "The model proposes… | TypeScript | 3 |
+| **[x-agent-kit ↗](https://github.com/karthikrshet/x-agent-kit#readme)** | X agents & X (Twitter) automation for builders: AI growth team with daily autopilot, 13 skills, 8 agents an… | JavaScript | 4 |
+| **[runbook-ai ↗](https://github.com/karthikrshet/runbook-ai)** | Lets an AI agent work through your runbook. It can look at everything and changes nothing without your yes. | TypeScript | 3 |
 | **[adintel.ai ↗](https://github.com/karthikrshet/adintel.ai)** | AI-powered campaign intelligence platform for media buyers (Meta, Google, TikTok). | TypeScript | 7 |
 | **[Career-Agents ↗](https://github.com/karthikrshet/Career-Agents)** | The Open-Source AI Career Operating System. 167 Specialized AI Agents across 19 Divisions, Voice Lab (27 La… | JavaScript | 72 |
 | **[InvarPay ↗](https://karthikrshet.github.io/InvarPay/)** | AI-native payment orchestration & reconciliation platform modeled on high-concurrency payment gateway archi… | Python | 3 |
 | **[agent-reliability ↗](https://karthikrshet.github.io/agent-reliability/)** | Open-source reliability engineering platform for tool-using AI agents. Run stateful evaluations, determinis… | Python | 3 |
 | **[worldmap-ai ↗](https://karthikrshet.github.io/worldmap-ai/)** | WorldMap AI is an open-source geospatial + AI platform for exploring map projections, comparing real geogra… | TypeScript | 3 |
 | **[coderag ↗](https://github.com/karthikrshet/coderag)** | Production-ready RAG for codebases using AST parsing, hybrid search & LLMs. | Python | 4 |
-| **[private-fraud-list ↗](https://github.com/karthikrshet/private-fraud-list)** | Share fraud accounts between companies without revealing who you are checking. Threshold OPRF private lookups. | TypeScript | 0 |
-| **[payout-seal ↗](https://github.com/karthikrshet/payout-seal)** | Tamper-evident seal for bank payout files. Catches any change between approval and upload. CSV, ISO 20022,… | TypeScript | 0 |
-| **[passkey-payments ↗](https://github.com/karthikrshet/passkey-payments)** | Approve payments with a passkey bound to the exact amount and payee. Replay protection and signed receipts. | TypeScript | 0 |
+| **[private-fraud-list ↗](https://github.com/karthikrshet/private-fraud-list)** | Share fraud accounts between companies without revealing who you are checking. Threshold OPRF private lookups. | TypeScript | 1 |
+| **[payout-seal ↗](https://github.com/karthikrshet/payout-seal)** | Tamper-evident seal for bank payout files. Catches any change between approval and upload. CSV, ISO 20022,… | TypeScript | 1 |
+| **[passkey-payments ↗](https://github.com/karthikrshet/passkey-payments)** | Approve payments with a passkey bound to the exact amount and payee. Replay protection and signed receipts. | TypeScript | 1 |
 | **[Nexora-A-Multi-Utility-Web-Portal-with-Real-Time-Usage-Tracking-and-AI-Integration ↗](https://github.com/karthikrshet/Nexora-A-Multi-Utility-Web-Portal-with-Real-Time-Usage-Tracking-and-AI-Integration)** | Multi-utility productivity portal with real-time usage tracking & AI. | JavaScript | 4 |
 | **[url-shortener-telegram-bot ↗](https://github.com/karthikrshet/url-shortener-telegram-bot)** | Telegram URL Shortener Bot with click tracking and analytics. | Python | 3 |
 | **[awesome-mcp-security ↗](https://karthikshet.com/repos)** | Curated list of MCP security tools: MCP scanners, agent skill scanners, MCP gateways, AI guardrails, prompt… | — | 1 |
@@ -264,7 +265,6 @@ An open-source emulator of **15 payment gateways** (Razorpay, PhonePe, Cashfree,
 | **[saarthi ↗](https://github.com/karthikrshet/saarthi#readme)** | The charioteer for your coding agents. 81 agents, 174 skills, 102 commands, 17 hooks, memory, a security sc… | JavaScript | 2 |
 | **[payment-gateway ↗](https://github.com/karthikrshet/payment-gateway)** | A full-stack, production-grade payment gateway simulation modeling Stripe & modern payment rails. Features… | JavaScript | 3 |
 | **[jobpilot-ai ↗](https://github.com/karthikrshet/jobpilot-ai)** | Personal AI job copilot discovering jobs, ranking match scores & generating applications. | TypeScript | 4 |
-| **[x-agent-kit ↗](https://github.com/karthikrshet/x-agent-kit#readme)** | X agents & X (Twitter) automation for builders: AI growth team with daily autopilot, 13 skills, 8 agents an… | JavaScript | 4 |
 | **[weblens-ai ↗](https://weblens-ai-two.vercel.app)** | An Agentic Website Intelligence & Exploration System | Python | 3 |
 | **[NeuroSymbolic-AI ↗](https://github.com/karthikrshet/NeuroSymbolic-AI)** | A hybrid neuro-symbolic multi-agent platform combining calibrated machine learning models, deterministic fo… | Python | 3 |
 | **[symbolic-neural-risk-platform ↗](https://github.com/karthikrshet/symbolic-neural-risk-platform)** | Enterprise-grade hybrid neuro-symbolic decision support system combining deep learning with deterministic s… | TypeScript | 4 |
@@ -276,7 +276,7 @@ An open-source emulator of **15 payment gateways** (Razorpay, PhonePe, Cashfree,
 | **[mcp-kavach ↗](https://karthikshet.com/repos/mcp-kavach-mcp-security-scanner-prompt-injection-secrets)** | Security scanner for MCP servers, AI agent configs and skills. Finds leaked secrets, tool poisoning and hid… | Python | 1 |
 | **[ekam ↗](https://github.com/karthikrshet/ekam)** | Ekam is a drop-in proxy for any MCP server that makes every side effect happen once per intent: a charge, a… | TypeScript | 1 |
 | **[ai-chatbot ↗](https://github.com/karthikrshet/ai-chatbot#-quick-start)** | Secure, self-hosted AI chatbot for any website. One <script> tag, answers only from your content or crawled… | JavaScript | 1 |
-| **[seed-skill ↗](https://karthikrshet.github.io/seed-skill/)** | 13 Claude skills to take a startup from idea to funded: competitor research, market sizing, financial model… | Python | 10 |
+| **[seed-skill ↗](https://karthikrshet.github.io/seed-skill/)** | 13 Claude skills to take a startup from idea to funded: competitor research, market sizing, financial model… | Python | 11 |
 | **[aegisheal ↗](https://github.com/karthikrshet/aegisheal)** | Agentic AI self-healing platform that monitors services, detects failures, finds the root cause with an AI… | JavaScript | 3 |
 | **[SandPay ↗](https://github.com/karthikrshet/SandPay)** | Every Indian payment gateway on localhost: Razorpay, PhonePe, Cashfree, PayU & Paytm emulator with UPI, all… | TypeScript | 2 |
 | **[tokray ↗](https://github.com/karthikrshet/tokray#readme)** | 🩻 X-ray your AI coding agents. Find wasted tokens in Claude Code, Codex, Gemini CLI & OpenCode, fix prompt-… | JavaScript | 1 |
@@ -381,11 +381,11 @@ An open-source emulator of **15 payment gateways** (Razorpay, PhonePe, Cashfree,
 
 <!-- CONTRIB_START -->
 <ul>
-  <li><b>Dec 25, 2026</b> &nbsp;Created branch in <b>runbook-ai</b> &nbsp;&middot;&nbsp; <a href='https://github.com/karthikrshet/runbook-ai'>repo</a></li>
-  <li><b>Dec 25, 2026</b> &nbsp;Created branch in <b>adintel.ai</b> &nbsp;&middot;&nbsp; <a href='https://github.com/karthikrshet/adintel.ai'>repo</a></li>
-  <li><b>Dec 25, 2026</b> &nbsp;Merged pull request #4 in <b>runbook-ai</b> &nbsp;&middot;&nbsp; <a href='https://github.com/karthikrshet/runbook-ai'>repo</a></li>
-  <li><b>Dec 25, 2026</b> &nbsp;Pushed to <code>main</code> on <b>adintel.ai</b> &nbsp;&middot;&nbsp; <a href='https://github.com/karthikrshet/adintel.ai'>repo</a></li>
-  <li><b>Dec 25, 2026</b> &nbsp;Pushed to <code>for-real</code> on <b>runbook-ai</b> &nbsp;&middot;&nbsp; <a href='https://github.com/karthikrshet/runbook-ai'>repo</a></li>
+  <li><b>Dec 26, 2026</b> &nbsp;Merged pull request #164 in <b>session-recorder-chrome-extension</b> &nbsp;&middot;&nbsp; <a href='https://github.com/prooflinedev/session-recorder-chrome-extension'>repo</a></li>
+  <li><b>Dec 26, 2026</b> &nbsp;Opened pull request #164 in <b>session-recorder-chrome-extension</b> &nbsp;&middot;&nbsp; <a href='https://github.com/prooflinedev/session-recorder-chrome-extension'>repo</a></li>
+  <li><b>Dec 26, 2026</b> &nbsp;Starred <b>passkey-payments</b> &nbsp;&middot;&nbsp; <a href='https://github.com/karthikrshet/passkey-payments'>repo</a></li>
+  <li><b>Dec 26, 2026</b> &nbsp;Starred <b>payout-seal</b> &nbsp;&middot;&nbsp; <a href='https://github.com/karthikrshet/payout-seal'>repo</a></li>
+  <li><b>Dec 26, 2026</b> &nbsp;Starred <b>private-fraud-list</b> &nbsp;&middot;&nbsp; <a href='https://github.com/karthikrshet/private-fraud-list'>repo</a></li>
 </ul>
 <!-- CONTRIB_END -->
 
