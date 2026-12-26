@@ -242,6 +242,7 @@ An open-source emulator of **15 payment gateways** (Razorpay, PhonePe, Cashfree,
 <!-- PROJECTS_START -->
 | Project | Description | Stack | ★ |
 | :-- | :-- | :-- | --: |
+| **[runbook-ai ↗](https://github.com/karthikrshet/runbook-ai)** | RunbookAI converts operational runbooks into evidence-gated agent workflows. Core idea: "The model proposes… | TypeScript | 3 |
 | **[adintel.ai ↗](https://github.com/karthikrshet/adintel.ai)** | AI-powered campaign intelligence platform for media buyers (Meta, Google, TikTok). | TypeScript | 7 |
 | **[Career-Agents ↗](https://github.com/karthikrshet/Career-Agents)** | The Open-Source AI Career Operating System. 167 Specialized AI Agents across 19 Divisions, Voice Lab (27 La… | JavaScript | 72 |
 | **[InvarPay ↗](https://karthikrshet.github.io/InvarPay/)** | AI-native payment orchestration & reconciliation platform modeled on high-concurrency payment gateway archi… | Python | 3 |
@@ -286,7 +287,6 @@ An open-source emulator of **15 payment gateways** (Razorpay, PhonePe, Cashfree,
 | **[ClaudeMark ↗](https://github.com/karthikrshet/ClaudeMark)** | Open-source, local-first AI watermark & provenance forensics platform (C2PA, metadata, steganography). | Python | 10 |
 | **[Paylane-Support-Agent ↗](https://github.com/karthikrshet/Paylane-Support-Agent)** | A chat support agent for Paylane that handles refunds, verification, frozen cards and escalations per polic… | Python | 3 |
 | **[Karthik-LeetCode-Solutions ↗](https://github.com/karthikrshet/Karthik-LeetCode-Solutions)** | Optimized Java solutions to LeetCode coding challenges with detailed problem explanations. | Java | 3 |
-| **[runbook-ai ↗](https://github.com/karthikrshet/runbook-ai)** | RunbookAI converts operational runbooks into evidence-gated agent workflows. Core idea: "The model proposes… | TypeScript | 3 |
 | **[kestrel ↗](https://github.com/karthikrshet/kestrel)** | Open-source autonomous software engineering platform & multi-agent orchestrator. | TypeScript | 5 |
 | **[tracegraph-ai ↗](https://github.com/karthikrshet/tracegraph-ai)** | AI-powered trace graph analysis & telemetry diagnostics for LLM architectures. | Python | 3 |
 | **[NVIDIA-Agent-Doctor ↗](https://github.com/karthikrshet/NVIDIA-Agent-Doctor)** | NVIDIA AI environment diagnostics, security, compatibility, and benchmarking CLI. | Python | 3 |
@@ -381,11 +381,11 @@ An open-source emulator of **15 payment gateways** (Razorpay, PhonePe, Cashfree,
 
 <!-- CONTRIB_START -->
 <ul>
-  <li><b>Dec 25, 2026</b> &nbsp;Merged pull request #85 in <b>Career-Agents</b> &nbsp;&middot;&nbsp; <a href='https://github.com/karthikrshet/Career-Agents'>repo</a></li>
-  <li><b>Dec 25, 2026</b> &nbsp;Merged pull request #1 in <b>adintel.ai</b> &nbsp;&middot;&nbsp; <a href='https://github.com/karthikrshet/adintel.ai'>repo</a></li>
-  <li><b>Dec 25, 2026</b> &nbsp;Opened pull request #1 in <b>adintel.ai</b> &nbsp;&middot;&nbsp; <a href='https://github.com/karthikrshet/adintel.ai'>repo</a></li>
-  <li><b>Dec 25, 2026</b> &nbsp;Opened pull request #85 in <b>Career-Agents</b> &nbsp;&middot;&nbsp; <a href='https://github.com/karthikrshet/Career-Agents'>repo</a></li>
-  <li><b>Dec 24, 2026</b> &nbsp;Pushed to <code>main</code> on <b>Career-Agents</b> &nbsp;&middot;&nbsp; <a href='https://github.com/karthikrshet/Career-Agents'>repo</a></li>
+  <li><b>Dec 25, 2026</b> &nbsp;Created branch in <b>runbook-ai</b> &nbsp;&middot;&nbsp; <a href='https://github.com/karthikrshet/runbook-ai'>repo</a></li>
+  <li><b>Dec 25, 2026</b> &nbsp;Created branch in <b>adintel.ai</b> &nbsp;&middot;&nbsp; <a href='https://github.com/karthikrshet/adintel.ai'>repo</a></li>
+  <li><b>Dec 25, 2026</b> &nbsp;Merged pull request #4 in <b>runbook-ai</b> &nbsp;&middot;&nbsp; <a href='https://github.com/karthikrshet/runbook-ai'>repo</a></li>
+  <li><b>Dec 25, 2026</b> &nbsp;Pushed to <code>main</code> on <b>adintel.ai</b> &nbsp;&middot;&nbsp; <a href='https://github.com/karthikrshet/adintel.ai'>repo</a></li>
+  <li><b>Dec 25, 2026</b> &nbsp;Pushed to <code>for-real</code> on <b>runbook-ai</b> &nbsp;&middot;&nbsp; <a href='https://github.com/karthikrshet/runbook-ai'>repo</a></li>
 </ul>
 <!-- CONTRIB_END -->
 
