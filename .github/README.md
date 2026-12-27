@@ -242,6 +242,7 @@ An open-source emulator of **15 payment gateways** (Razorpay, PhonePe, Cashfree,
 <!-- PROJECTS_START -->
 | Project | Description | Stack | ★ |
 | :-- | :-- | :-- | --: |
+| **[ai-chatbot ↗](https://github.com/karthikrshet/ai-chatbot#-quick-start)** | Secure, self-hosted AI chatbot for any website. One <script> tag, answers only from your content or crawled… | JavaScript | 1 |
 | **[x-agent-kit ↗](https://github.com/karthikrshet/x-agent-kit#readme)** | X agents & X (Twitter) automation for builders: AI growth team with daily autopilot, 13 skills, 8 agents an… | JavaScript | 4 |
 | **[runbook-ai ↗](https://github.com/karthikrshet/runbook-ai)** | Lets an AI agent work through your runbook. It can look at everything and changes nothing without your yes. | TypeScript | 3 |
 | **[adintel.ai ↗](https://github.com/karthikrshet/adintel.ai)** | AI-powered campaign intelligence platform for media buyers (Meta, Google, TikTok). | TypeScript | 7 |
@@ -275,8 +276,7 @@ An open-source emulator of **15 payment gateways** (Razorpay, PhonePe, Cashfree,
 | **[rickshaw-royale ↗](https://karthikrshet.github.io/rickshaw-royale/)** | Browser battle royale set around MG Road, Bengaluru. Three.js, no install, no game engine. | HTML | 1 |
 | **[mcp-kavach ↗](https://karthikshet.com/repos/mcp-kavach-mcp-security-scanner-prompt-injection-secrets)** | Security scanner for MCP servers, AI agent configs and skills. Finds leaked secrets, tool poisoning and hid… | Python | 1 |
 | **[ekam ↗](https://github.com/karthikrshet/ekam)** | Ekam is a drop-in proxy for any MCP server that makes every side effect happen once per intent: a charge, a… | TypeScript | 1 |
-| **[ai-chatbot ↗](https://github.com/karthikrshet/ai-chatbot#-quick-start)** | Secure, self-hosted AI chatbot for any website. One <script> tag, answers only from your content or crawled… | JavaScript | 1 |
-| **[seed-skill ↗](https://karthikrshet.github.io/seed-skill/)** | 13 Claude skills to take a startup from idea to funded: competitor research, market sizing, financial model… | Python | 11 |
+| **[seed-skill ↗](https://karthikrshet.github.io/seed-skill/)** | 13 Claude skills to take a startup from idea to funded: competitor research, market sizing, financial model… | Python | 13 |
 | **[aegisheal ↗](https://github.com/karthikrshet/aegisheal)** | Agentic AI self-healing platform that monitors services, detects failures, finds the root cause with an AI… | JavaScript | 3 |
 | **[SandPay ↗](https://github.com/karthikrshet/SandPay)** | Every Indian payment gateway on localhost: Razorpay, PhonePe, Cashfree, PayU & Paytm emulator with UPI, all… | TypeScript | 2 |
 | **[tokray ↗](https://github.com/karthikrshet/tokray#readme)** | 🩻 X-ray your AI coding agents. Find wasted tokens in Claude Code, Codex, Gemini CLI & OpenCode, fix prompt-… | JavaScript | 1 |
@@ -294,7 +294,7 @@ An open-source emulator of **15 payment gateways** (Razorpay, PhonePe, Cashfree,
 | **[kaegis-ai ↗](https://github.com/karthikrshet/kaegis-ai)** | The Open Enterprise AI Operating System for Building, Deploying, Governing & Scaling Enterprise AI Applicat… | Python | 3 |
 | **[open-ai-portfolio ↗](https://github.com/karthikrshet/open-ai-portfolio)** | Open-source AI Engineer portfolio template with project case studies & terminal UI. | TypeScript | 3 |
 | **[GPU-Insight-AI ↗](https://github.com/karthikrshet/GPU-Insight-AI)** | Open-source Android GPU monitoring & AI diagnostics platform built with Kotlin & Gemini AI. | Kotlin | 3 |
-| **[LearnOS-ai ↗](https://github.com/karthikrshet/LearnOS-ai)** | AI-powered Learning OS generating personalized roadmaps, projects & AI workspaces. | TypeScript | 5 |
+| **[LearnOS-ai ↗](https://github.com/karthikrshet/LearnOS-ai)** | AI-powered Learning OS generating personalized roadmaps, projects & AI workspaces. | TypeScript | 6 |
 | **[CareerByte-AI ↗](https://github.com/karthikrshet/CareerByte-AI)** | Open-source AI Career Copilot for job discovery, ATS optimization & interview prep. | TypeScript | 4 |
 | **[forage-midas-JPMorgan ↗](https://github.com/karthikrshet/forage-midas-JPMorgan)** | JPMorgan Chase & Co. Advanced Software Engineering Simulation | Java | 3 |
 | **[backend-engineer-portfolio ↗](https://karthikrshet.github.io/backend-engineer-portfolio/)** | — | HTML | 3 |
@@ -381,11 +381,11 @@ An open-source emulator of **15 payment gateways** (Razorpay, PhonePe, Cashfree,
 
 <!-- CONTRIB_START -->
 <ul>
-  <li><b>Dec 25, 2026</b> &nbsp;Pushed to <code>for-real</code> on <b>runbook-ai</b> &nbsp;&middot;&nbsp; <a href='https://github.com/karthikrshet/runbook-ai'>repo</a></li>
-  <li><b>Dec 26, 2026</b> &nbsp;Merged pull request #164 in <b>session-recorder-chrome-extension</b> &nbsp;&middot;&nbsp; <a href='https://github.com/prooflinedev/session-recorder-chrome-extension'>repo</a></li>
-  <li><b>Dec 26, 2026</b> &nbsp;Opened pull request #164 in <b>session-recorder-chrome-extension</b> &nbsp;&middot;&nbsp; <a href='https://github.com/prooflinedev/session-recorder-chrome-extension'>repo</a></li>
-  <li><b>Dec 26, 2026</b> &nbsp;Starred <b>passkey-payments</b> &nbsp;&middot;&nbsp; <a href='https://github.com/karthikrshet/passkey-payments'>repo</a></li>
-  <li><b>Dec 26, 2026</b> &nbsp;Starred <b>payout-seal</b> &nbsp;&middot;&nbsp; <a href='https://github.com/karthikrshet/payout-seal'>repo</a></li>
+  <li><b>Dec 27, 2026</b> &nbsp;Merged pull request #13 in <b>ai-chatbot</b> &nbsp;&middot;&nbsp; <a href='https://github.com/karthikrshet/ai-chatbot'>repo</a></li>
+  <li><b>Dec 27, 2026</b> &nbsp;Opened pull request #13 in <b>ai-chatbot</b> &nbsp;&middot;&nbsp; <a href='https://github.com/karthikrshet/ai-chatbot'>repo</a></li>
+  <li><b>Dec 27, 2026</b> &nbsp;Merged pull request #12 in <b>ai-chatbot</b> &nbsp;&middot;&nbsp; <a href='https://github.com/karthikrshet/ai-chatbot'>repo</a></li>
+  <li><b>Dec 27, 2026</b> &nbsp;Opened pull request #12 in <b>ai-chatbot</b> &nbsp;&middot;&nbsp; <a href='https://github.com/karthikrshet/ai-chatbot'>repo</a></li>
+  <li><b>Dec 26, 2026</b> &nbsp;Pushed to <code>feat/timeline-lane-filters</code> on <b>session-recorder-chrome-extension</b> &nbsp;&middot;&nbsp; <a href='https://github.com/karthikrshet/session-recorder-chrome-extension'>repo</a></li>
 </ul>
 <!-- CONTRIB_END -->
 
