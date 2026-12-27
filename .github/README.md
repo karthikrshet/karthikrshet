@@ -381,11 +381,11 @@ An open-source emulator of **15 payment gateways** (Razorpay, PhonePe, Cashfree,
 
 <!-- CONTRIB_START -->
 <ul>
+  <li><b>Dec 25, 2026</b> &nbsp;Pushed to <code>for-real</code> on <b>runbook-ai</b> &nbsp;&middot;&nbsp; <a href='https://github.com/karthikrshet/runbook-ai'>repo</a></li>
   <li><b>Dec 26, 2026</b> &nbsp;Merged pull request #164 in <b>session-recorder-chrome-extension</b> &nbsp;&middot;&nbsp; <a href='https://github.com/prooflinedev/session-recorder-chrome-extension'>repo</a></li>
   <li><b>Dec 26, 2026</b> &nbsp;Opened pull request #164 in <b>session-recorder-chrome-extension</b> &nbsp;&middot;&nbsp; <a href='https://github.com/prooflinedev/session-recorder-chrome-extension'>repo</a></li>
   <li><b>Dec 26, 2026</b> &nbsp;Starred <b>passkey-payments</b> &nbsp;&middot;&nbsp; <a href='https://github.com/karthikrshet/passkey-payments'>repo</a></li>
   <li><b>Dec 26, 2026</b> &nbsp;Starred <b>payout-seal</b> &nbsp;&middot;&nbsp; <a href='https://github.com/karthikrshet/payout-seal'>repo</a></li>
-  <li><b>Dec 26, 2026</b> &nbsp;Starred <b>private-fraud-list</b> &nbsp;&middot;&nbsp; <a href='https://github.com/karthikrshet/private-fraud-list'>repo</a></li>
 </ul>
 <!-- CONTRIB_END -->
 
