@@ -242,6 +242,8 @@ An open-source emulator of **15 payment gateways** (Razorpay, PhonePe, Cashfree,
 <!-- PROJECTS_START -->
 | Project | Description | Stack | ★ |
 | :-- | :-- | :-- | --: |
+| **[awesome-claude-skills ↗](https://karthikshet.com/repos)** | Curated list of Claude skills, Claude Code plugins and SKILL.md agent skills for coding, design, writing, m… | — | 1 |
+| **[awesome-mcp-security ↗](https://karthikshet.com/repos)** | Curated list of MCP security tools: MCP scanners, agent skill scanners, MCP gateways, AI guardrails, prompt… | — | 1 |
 | **[ai-chatbot ↗](https://github.com/karthikrshet/ai-chatbot#-quick-start)** | Secure, self-hosted AI chatbot for any website. One <script> tag, answers only from your content or crawled… | JavaScript | 1 |
 | **[x-agent-kit ↗](https://github.com/karthikrshet/x-agent-kit#readme)** | X agents & X (Twitter) automation for builders: AI growth team with daily autopilot, 13 skills, 8 agents an… | JavaScript | 4 |
 | **[runbook-ai ↗](https://github.com/karthikrshet/runbook-ai)** | Lets an AI agent work through your runbook. It can look at everything and changes nothing without your yes. | TypeScript | 3 |
@@ -256,10 +258,8 @@ An open-source emulator of **15 payment gateways** (Razorpay, PhonePe, Cashfree,
 | **[passkey-payments ↗](https://github.com/karthikrshet/passkey-payments)** | Approve payments with a passkey bound to the exact amount and payee. Replay protection and signed receipts. | TypeScript | 1 |
 | **[Nexora-A-Multi-Utility-Web-Portal-with-Real-Time-Usage-Tracking-and-AI-Integration ↗](https://github.com/karthikrshet/Nexora-A-Multi-Utility-Web-Portal-with-Real-Time-Usage-Tracking-and-AI-Integration)** | Multi-utility productivity portal with real-time usage tracking & AI. | JavaScript | 4 |
 | **[url-shortener-telegram-bot ↗](https://github.com/karthikrshet/url-shortener-telegram-bot)** | Telegram URL Shortener Bot with click tracking and analytics. | Python | 3 |
-| **[awesome-mcp-security ↗](https://karthikshet.com/repos)** | Curated list of MCP security tools: MCP scanners, agent skill scanners, MCP gateways, AI guardrails, prompt… | — | 1 |
 | **[awesome-indian-payments ↗](https://karthikshet.com/repos)** | Curated list for Indian payments developers: Razorpay, PhonePe, Cashfree, Paytm, PayU SDKs, UPI QR and deep… | — | 1 |
 | **[awesome-coding-agents ↗](https://karthikshet.com/repos)** | Curated list of open-source AI coding agents: Claude Code, Codex, Gemini CLI, OpenCode, Aider, OpenHands, S… | — | 1 |
-| **[awesome-claude-skills ↗](https://karthikshet.com/repos)** | Curated list of Claude skills, Claude Code plugins and SKILL.md agent skills for coding, design, writing, m… | — | 1 |
 | **[awesome-ai-agent-reliability ↗](https://karthikshet.com/repos)** | Curated list of AI agent reliability tools: durable execution, idempotent tool calls, LLM evals, agent benc… | — | 1 |
 | **[localpay ↗](https://github.com/karthikrshet/localpay)** | Test your Razorpay integration offline. A free, open-source local emulator of the Razorpay API with a test… | TypeScript | 4 |
 | **[wedding-invitation ↗](https://madeeha-ameenuddin.vercel.app)** | A premium, cinematic digital wedding invitation featuring elegant Islamic design, royal palace doors, golde… | TypeScript | 5 |
@@ -276,7 +276,7 @@ An open-source emulator of **15 payment gateways** (Razorpay, PhonePe, Cashfree,
 | **[rickshaw-royale ↗](https://karthikrshet.github.io/rickshaw-royale/)** | Browser battle royale set around MG Road, Bengaluru. Three.js, no install, no game engine. | HTML | 1 |
 | **[mcp-kavach ↗](https://karthikshet.com/repos/mcp-kavach-mcp-security-scanner-prompt-injection-secrets)** | Security scanner for MCP servers, AI agent configs and skills. Finds leaked secrets, tool poisoning and hid… | Python | 1 |
 | **[ekam ↗](https://github.com/karthikrshet/ekam)** | Ekam is a drop-in proxy for any MCP server that makes every side effect happen once per intent: a charge, a… | TypeScript | 1 |
-| **[seed-skill ↗](https://karthikrshet.github.io/seed-skill/)** | 13 Claude skills to take a startup from idea to funded: competitor research, market sizing, financial model… | Python | 13 |
+| **[seed-skill ↗](https://karthikrshet.github.io/seed-skill/)** | 13 Claude skills to take a startup from idea to funded: competitor research, market sizing, financial model… | Python | 14 |
 | **[aegisheal ↗](https://github.com/karthikrshet/aegisheal)** | Agentic AI self-healing platform that monitors services, detects failures, finds the root cause with an AI… | JavaScript | 3 |
 | **[SandPay ↗](https://github.com/karthikrshet/SandPay)** | Every Indian payment gateway on localhost: Razorpay, PhonePe, Cashfree, PayU & Paytm emulator with UPI, all… | TypeScript | 2 |
 | **[tokray ↗](https://github.com/karthikrshet/tokray#readme)** | 🩻 X-ray your AI coding agents. Find wasted tokens in Claude Code, Codex, Gemini CLI & OpenCode, fix prompt-… | JavaScript | 1 |
@@ -381,11 +381,11 @@ An open-source emulator of **15 payment gateways** (Razorpay, PhonePe, Cashfree,
 
 <!-- CONTRIB_START -->
 <ul>
+  <li><b>Dec 27, 2026</b> &nbsp;Pushed to <code>main</code> on <b>ai-chatbot</b> &nbsp;&middot;&nbsp; <a href='https://github.com/karthikrshet/ai-chatbot'>repo</a></li>
+  <li><b>Dec 27, 2026</b> &nbsp;Created branch in <b>ai-chatbot</b> &nbsp;&middot;&nbsp; <a href='https://github.com/karthikrshet/ai-chatbot'>repo</a></li>
+  <li><b>Dec 27, 2026</b> &nbsp;Pushed to <code>main</code> on <b>ai-chatbot</b> &nbsp;&middot;&nbsp; <a href='https://github.com/karthikrshet/ai-chatbot'>repo</a></li>
+  <li><b>Dec 27, 2026</b> &nbsp;Created branch in <b>ai-chatbot</b> &nbsp;&middot;&nbsp; <a href='https://github.com/karthikrshet/ai-chatbot'>repo</a></li>
   <li><b>Dec 27, 2026</b> &nbsp;Merged pull request #13 in <b>ai-chatbot</b> &nbsp;&middot;&nbsp; <a href='https://github.com/karthikrshet/ai-chatbot'>repo</a></li>
-  <li><b>Dec 27, 2026</b> &nbsp;Opened pull request #13 in <b>ai-chatbot</b> &nbsp;&middot;&nbsp; <a href='https://github.com/karthikrshet/ai-chatbot'>repo</a></li>
-  <li><b>Dec 27, 2026</b> &nbsp;Merged pull request #12 in <b>ai-chatbot</b> &nbsp;&middot;&nbsp; <a href='https://github.com/karthikrshet/ai-chatbot'>repo</a></li>
-  <li><b>Dec 27, 2026</b> &nbsp;Opened pull request #12 in <b>ai-chatbot</b> &nbsp;&middot;&nbsp; <a href='https://github.com/karthikrshet/ai-chatbot'>repo</a></li>
-  <li><b>Dec 26, 2026</b> &nbsp;Pushed to <code>feat/timeline-lane-filters</code> on <b>session-recorder-chrome-extension</b> &nbsp;&middot;&nbsp; <a href='https://github.com/karthikrshet/session-recorder-chrome-extension'>repo</a></li>
 </ul>
 <!-- CONTRIB_END -->
 
